@@ -7,7 +7,7 @@
 [Team Gantt Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Team-4-Gantt-Chart)   
 
 # EBow Research
-[Microcontroller]()   
+[Microcontroller](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Microcontroller-Research)   
 [Pull Sensor]()   
 [IR]()   
 [Audio]()   
