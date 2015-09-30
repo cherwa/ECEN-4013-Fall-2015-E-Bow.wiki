@@ -1,9 +1,10 @@
 # Welcome to the Tim EBow Wiki!
 
 ##**About The Project**
-> The E-Bow emits narrow IR beams at varying lengths to decimate enemies. The variable length  
-> is determined by the Hero’s strength as they pull the draw string. It also has visuals to indicate the  
-> strength of each attack as well as sound cues to signal when the E-Bow is drawn and released.  
+> The E-Bow emits narrow IR beams at varying lengths to decimate enemies.  
+> The variable length is determined by the Hero’s strength as they pull 
+> the draw string. It also has visuals to indicate the strength of each 
+> attack as well as sound cues to signal when the E-Bow is drawn and released.  
 
 [Source](http://ecen4013.okstate.edu/docs/project2/fa2015/Fall2015E-BowRequirements.pdf)
 
