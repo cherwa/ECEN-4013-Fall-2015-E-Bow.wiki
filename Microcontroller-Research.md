@@ -7,6 +7,10 @@
 ## **Comparison Table**
 
 # **Main Loop**
+The microcontroller software will be programmed in Atmel Studio 6 using the C language.  
+It will be compiled using the built-in avr_gcc.exe compiler, and will use the -Os flag   
+to optimize the code for size. The size is the main concern of the software because it   
+is the most limited factor of the microcontroller.  
 
 ## **Global Variables**
 | Type    | Name      | Purpose                                                                                                                                                          |
