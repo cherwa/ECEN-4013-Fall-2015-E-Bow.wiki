@@ -24,13 +24,6 @@
 [Power](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Power-Prototyping)   
 [Packaging](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Packaging-Prototyping)   
 
-# EBow Integration 1
-[Microcontroller]()   
-[Pull Sensor]()   
-[IR]()   
-[Audio]()   
-[Visual]()   
-[Power]()   
-[Packaging]() 
+# [EBow Integration 1](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Integration-1)
 
-# EBow Integration 2
+# [EBow Integration 2](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Integration-2)
