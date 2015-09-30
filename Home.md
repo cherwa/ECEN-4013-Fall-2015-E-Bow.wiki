@@ -1,5 +1,7 @@
 # Welcome to the Tim EBow Wiki!
 
+![timmy](http://ic.pics.livejournal.com/luvthatdrtywata/14770536/391366/391366_original.jpg)
+
 ##**About The Project**
 > The E-Bow emits narrow IR beams at varying lengths to decimate enemies.  
 > The variable length is determined by the Hero’s strength as they pull 
