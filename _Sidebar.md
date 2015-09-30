@@ -8,7 +8,7 @@
 
 # EBow Research
 [Microcontroller](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Microcontroller-Research)   
-[Pull Sensor]()   
+[Pull Sensor](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Pull-Sensor-Research)   
 [IR]()   
 [Audio]()   
 [Visual]()   
