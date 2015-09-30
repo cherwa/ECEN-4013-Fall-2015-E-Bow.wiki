@@ -16,13 +16,13 @@
 [Packaging](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Packaging-Research)
 
 # EBow Prototyping
-[Microcontroller]()   
-[Pull Sensor]()   
-[IR]()   
-[Audio]()   
-[Visual]()   
-[Power]()   
-[Packaging]()   
+[Microcontroller](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Microcontroller-Prototyping)   
+[Pull Sensor](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Pull-Sensor-Prototyping)   
+[IR](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/IR-Prototyping)   
+[Audio](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Audio-Prototyping)   
+[Visual](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Visual-Prototyping)   
+[Power](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Power-Prototyping)   
+[Packaging](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Packaging-Prototyping)   
 
 # EBow Integration 1
 [Microcontroller]()   
