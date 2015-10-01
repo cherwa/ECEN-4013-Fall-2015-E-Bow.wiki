@@ -11,9 +11,9 @@
 [Source](http://ecen4013.okstate.edu/docs/project2/fa2015/Fall2015E-BowRequirements.pdf)
 
 ## **Team 4 Members**
-Katie Hobble (Project Manager)  
-Trevor Eckert (Lead Engineer)  
-Ben Wellington  
-Jarod Feller  
-Nick Ritchie  
-Michael Gotwald  
++ Katie Hobble (Project Manager)  
++ Trevor Eckert (Lead Engineer)  
++ Ben Wellington  
++ Jarod Feller  
++ Nick Ritchie  
++ Michael Gotwald  
