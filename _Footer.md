@@ -1,1 +1,3 @@
-**Team 4 - Tim Ebow Wiki**
+||
+|:--:|
+| Team 4 - Tim Ebow Wiki |
