@@ -1,6 +1,6 @@
 # Welcome to the Tim EBow Wiki!
 
-![timmy](http://ic.pics.livejournal.com/luvthatdrtywata/14770536/391366/391366_original.jpg)
+![timmy](http://ic.pics.livejournal.com/luvthatdrtywata/14770536/391366/391366_original.jpg "Our Fearless Leader")
 
 ##**About The Project**
 > The E-Bow emits narrow IR beams at varying lengths to decimate enemies.  
