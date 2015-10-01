@@ -28,9 +28,9 @@ is the most limited factor of the microcontroller.
 | uintX_t | MAX_HEALTH    |                                                                               |
 ## **Flowcharts**
 
-![main](http://i.imgur.com/NEX8kl9.png)
-![init](http://i.imgur.com/jw59nH4.png)
-![ISR](http://i.imgur.com/WMRYmFE.png)
-![mainLoop](http://i.imgur.com/wUVUrXD.png)
-![coolDownMode](http://i.imgur.com/QjA0xWj.png)
+![main](http://i.imgur.com/NEX8kl9.png "Main")
+![init](http://i.imgur.com/jw59nH4.png "Init")
+![ISR](http://i.imgur.com/WMRYmFE.png "Mana ISR")
+![mainLoop](http://i.imgur.com/wUVUrXD.png "Main Loop")
+![coolDownMode](http://i.imgur.com/QjA0xWj.png "Cool Down")
 
