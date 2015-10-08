@@ -1,6 +1,7 @@
 # Welcome to the Tim EBow Wiki!
 
-![timmy](http://ic.pics.livejournal.com/luvthatdrtywata/14770536/391366/391366_original.jpg "Our Fearless Leader")
+![timmy](http://ic.pics.livejournal.com/luvthatdrtywata/14770536/391366/391366_original.jpg "Our Fearless Leader")   
+[Source](http://ic.pics.livejournal.com/luvthatdrtywata/14770536/391366/391366_original.jpg)
 
 ##**About The Project**
 > The E-Bow emits narrow IR beams at varying lengths to decimate enemies.  
@@ -17,3 +18,6 @@
 + Jarod Feller  
 + Nick Ritchie  
 + Michael Gotwald  
+
+## **Current Block Diagram**
+![block](http://i.imgur.com/ioS5qh6.png "Block Diagram V 1.1")
