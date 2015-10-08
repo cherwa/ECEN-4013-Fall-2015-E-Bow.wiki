@@ -1,5 +1,5 @@
 ## Block Diagram V 1.2
-![Block Diagram V 1.2](http://i.imgur.com/EYYQJI6.png)   
+![Block Diagram V 1.2](http://i.imgur.com/jWlnnD5.png)   
 
 ###Older Block Diagrams
 
