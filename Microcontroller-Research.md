@@ -1,8 +1,8 @@
 # **Microcontroller**
 
-## **Specs**
+### **Comparison Table**
 
-## **Block Diagram**
+### **Block Diagram**
 
 ## **Comparison Table**
 
