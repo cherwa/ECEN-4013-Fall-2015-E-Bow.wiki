@@ -14,7 +14,9 @@ is the most limited factor of the microcontroller.
 ## **Main Loop Requirements**
 >Attacking   
 >- The E-bow should be capable of rapid fire, but have a cool down if fired continuously for a short
-amount of time. (similar to the plasma rifle in halo)   
+amount of time. (similar to the plasma rifle in halo)    
+
+ 
 ## **Global Variables**
 | Type    | Name      | Purpose                                                                                                                                                          |
 |---------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
