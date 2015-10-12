@@ -21,3 +21,6 @@ use the SD card slot to display images.
 ######Option 2
 The secondary LCD display is a similar option as above but with a touchscreen. Because 
 There is no use for a touchscreen and  would require many more pins on the microcontroller.  
+
+####LCD Display Logic
+![LCD](http://i.imgur.com/2pqPvCm.png "LCD Display Flowchart")  
