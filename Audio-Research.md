@@ -44,10 +44,10 @@ of 5V.
 
 ######Option 2
 Option 2 is an amplifier board that holds a PAM8302A chip that is already pre-built and   
-would not show engineering improvement and modification. This board also takes up a lot of     
-space on the outside of the bow with having to make close connections direct to the    
-speaker.    
- 
+would not show engineering improvement and modification. This board also takes up a    
+lot of space on the outside of the bow with having to make close connections direct to    
+the speaker.    
+
 ##**Speaker** 
 ![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")
 
@@ -66,8 +66,9 @@ For the speaker selection, the team wants to have a speaker that can have optima
 output when adding in the amplifier component. When the bow is drawn and released at   
 different strengths the audio must be varied so in order to select the best speaker the    
 team would like a small speaker with the ability to not diffuse with the amplification.    
-Another component of this selection is choosing a speaker that is already in some form of   
-case. This speaker has a flush case that can be mounted to the bow. If the speaker option   
-for the non-enclosed 1.5" from Adafruit is used then a 3D printed case would have to be    
-made so that it could be mounted to the bow. This option also has the highest power rating   
-so in the event of a power surge or malfunction this should prevent the speaker from frying.   
+Another component of this selection is choosing a speaker that is already in some form    
+of case. This speaker has a flush case that can be mounted to the bow. If the speaker   
+option for the non-enclosed 1.5" from Adafruit is used then a 3D printed case would have    
+to be made so that it could be mounted to the bow. This option also has the highest power   
+rating so in the event of a power surge or malfunction this should prevent the speaker    
+from frying.   
