@@ -8,6 +8,7 @@
 >  - It must also indicate when it is in cool down   
 
 ##**SD Card Reader**
+![SD](http://i.imgur.com/gS4MMu0.png "SD Card Reader")
 ####**SD Card Reader Summary**
 |    Brand   |             Model            |    Size (in)   | Memory (GB) |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
@@ -15,8 +16,18 @@
 | 4D Systems | SOMO-II Audio Sound Module   |        0.8x0.8 | 32          | $25.00 | 
 | TFT LCD    | ILI9340                      | 2.2 (diagonal) | 4           | $24.95 | 
 
+######Option 1
+The first option selected is the Breakout Board from Adafruit.com. This board can support  
+a 4GB micros which is more than adequate for the file sizes that will be used for the audio.   
+Out of the 3 options considered this is the cheapest selection. It is also the medium size considered. 
 
+######Option 2
+The SOMO-II Sound module has higher memory capacity and it slightly smaller than this selection   
+however it does cost considerably more and is only available from Australia so shipping time is  
+a big concern here.   
+ 
 ##**Amplifier**
+![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")
 ####**Amplifier Summary**
 |    Brand   |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
 |:----------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
@@ -24,10 +35,36 @@
 | Adafruit   | PAM8302A |   0.6x0.9 | 3                      | Yes            | $3.95 | 
 | Burr-Brown | OPA134   | 1.6x2.6   | 5                      | No             | $2.94 | 
 
-##**Speaker**
+######Option 1
+The first choice selected is the LM358N Op-amp. This choice was selected as the team has   
+experience using this chip in Experimental Methods. It also has a minimum voltage supply of  
+3V which is in the range as the team is anticipating using a voltage supply of 5V.  
+
+######Option 2
+Option 2 is an amplifier board that holds a PAM8302A chip that is already pre-built and would   
+not show engineering improvement and modification. This board also takes up a lot of  
+space on the outside of the bow with having to make close connections direct to the speaker.   
+
+##**Speaker** 
+![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")
+
 ####**Speaker Summary**
 |    Brand   |    Model    | Diameter (in) | Impedance (Ω) | Power Rating (W) | Freq. Range (Hz) | Price |     Casing    |
 |:----------:|:-----------:|:-------------:|:-------------:|------------------|------------------|:-----:|:-------------:|
 | PUI Audio  | AS01508MR-R |          0.59 |             8 |              1.2 |        900-12000 | $4.15 | Self-Enclosed |
 | Adafruit   | PAM8302A    |           1.1 |             8 |              0.2 |         F0-11000 | $1.85 | Hard Plastic  |
 | Burr-Brown | OPA134      |           1.5 |             8 |             0.25 |        440-20000 | $1.75 | None          |
+
+######Option 1
+The first choice speaker selection is the semi-enclosed  0.59" speaker from mouser.com.    
+This speaker is the highest cost for the 3 options considered but has the smallest space    
+and optimal range of frequency. This speaker has a frequency of 900Hz to 12kHz.    
+For the speaker selection, the team wants to have a speaker that can have optimal   
+output when adding in the amplifier component. When the bow is drawn and released at different    
+strengths the audio must be varied so in order to select the best speaker the team would like   
+a small speaker with the ability to not diffuse with the amplification. Another component of   
+this selection is choosing a speaker that is already in some form of case. This speaker has   
+a flush case that can be mounted to the bow. If the speaker option for the non-enclosed 1.5"   
+from Adafruit is used then a 3D printed case would have to be made so that it could be mounted   
+to the bow. This option also has the highest power rating so in the event of a power surge    
+or malfunction this should prevent the speaker from frying.   
