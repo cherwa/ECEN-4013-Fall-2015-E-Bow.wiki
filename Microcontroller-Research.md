@@ -11,6 +11,10 @@ It will be compiled using the built-in avr_gcc.exe compiler, and will use the -O
 to optimize the code for size. The size is the main concern of the software because it   
 is the most limited factor of the microcontroller.  
 
+## **Main Loop Requirements**
+>Attacking   
+>- The E-bow should be capable of rapid fire, but have a cool down if fired continuously for a short
+amount of time. (similar to the plasma rifle in halo)   
 ## **Global Variables**
 | Type    | Name      | Purpose                                                                                                                                                          |
 |---------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -32,4 +36,3 @@ is the most limited factor of the microcontroller.
 ![ISR](http://i.imgur.com/WMRYmFE.png "Mana ISR")
 ![mainLoop](http://i.imgur.com/wUVUrXD.png "Main Loop")
 ![coolDownMode](http://i.imgur.com/QjA0xWj.png "Cool Down")
-
