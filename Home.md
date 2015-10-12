@@ -20,4 +20,4 @@
 + Michael Gotwald  
 
 ## **Current Block Diagram**
-![block](http://i.imgur.com/jWlnnD5.png "Block Diagram V 1.2")
+![block](http://i.imgur.com/4Y39WVY.png "Block Diagram V 1.2")
