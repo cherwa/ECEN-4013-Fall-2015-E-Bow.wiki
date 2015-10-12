@@ -11,7 +11,7 @@
 [Pull Sensor](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Pull-Sensor-Research)   
 [IR](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/IR-Research)   
 [Audio](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Audio-Research)   
-[Visual](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Visual-Research)   
+[LCD Display](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Visual-Research)   
 [Power](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Power-Research)   
 [Packaging](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Packaging-Research)
 
@@ -20,7 +20,7 @@
 [Pull Sensor](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Pull-Sensor-Prototyping)   
 [IR](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/IR-Prototyping)   
 [Audio](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Audio-Prototyping)   
-[Visual](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Visual-Prototyping)   
+[LCD Display](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Visual-Prototyping)   
 [Power](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Power-Prototyping)   
 [Packaging](https://github.com/cherwa/ECEN-4013-Fall-2015-E-Bow/wiki/Packaging-Prototyping)   
 
