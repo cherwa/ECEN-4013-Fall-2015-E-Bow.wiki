@@ -69,6 +69,6 @@ team would like a small speaker with the ability to not diffuse with the amplifi
 Another component of this selection is choosing a speaker that is already in some form    
 of case. This speaker has a flush case that can be mounted to the bow. If the speaker   
 option for the non-enclosed 1.5" from Adafruit is used then a 3D printed case would have    
-to be made so that it could be mounted to the bow. This option also has the highest power   
-rating so in the event of a power surge or malfunction this should prevent the speaker    
-from frying.   
+to be made so that it could be mounted to the bow. This option also has the highest    
+power rating so in the event of a power surge or malfunction this should prevent    
+the speaker from frying.    
