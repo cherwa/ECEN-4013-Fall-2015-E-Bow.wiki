@@ -36,11 +36,11 @@ _____
 ####LCD Display Casing
 As for packaging it was decided to also 3D print a holder for the LCD display and then   
 attaching that holder to the bow directly by using screws through the back of the case.   
-Below is a design found online. For the secondary option I have considered building a mount   
-out of wood but this would be slightly more challenging as smaller pieces of wood tend to   
-break easier and are not as easy to work with. The third choice of packaging for the lcd display  
-was to simply use bungee cords with hooks on the end and wrap them around the frame of the   
-bow and through the four holes on the driver board that the LCD is attached to.  
-This was decided against because it would not provide a secure or stable mount and would   
-also not be very aesthetically appealing.   
+Below is a design found online. For the secondary option I have considered building a 
+mount out of wood but this would be slightly more challenging as smaller pieces of wood
+tend to break easier and are not as easy to work with. The third choice of packaging 
+for the lcd display was to simply use bungee cords with hooks on the end and wrap them 
+around the frame of the bow and through the four holes on the driver board that the LCD 
+is attached to. This was decided against because it would not provide a secure or stable
+mount and would also not be very aesthetically appealing.   
 ![LCD](http://i.imgur.com/EtRr1xPm.png "LCD Display Casing")   
