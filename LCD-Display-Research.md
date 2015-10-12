@@ -1,4 +1,5 @@
 ## **LCD Display Research**
+![LCD](http://i.imgur.com/YLhCfsS.png "LCD Display")   
 
 ####**Visual Requirements**
 >Visual Indication   
@@ -9,7 +10,10 @@
 > 2.4. It must also indicate when it is in cool down   
 
 ####LCD Display Summary
-
+|  Brand |  Model  | Size (in) |          Display         |  Price |
+|:------:|:-------:|:---------:|:------------------------:|:------:|
+| ILITEK | ILI9340 |       2.2 | 320x240 RGB              | $24.95 |
+| ILITEK | ILI9341 |       2.8 | 240x320 RGB Touch Screen | $29.95 |   
 
 ######Option 1
 The first choice LCD display is the ILI9340 which is a 2.2” TFT 18 bit  
