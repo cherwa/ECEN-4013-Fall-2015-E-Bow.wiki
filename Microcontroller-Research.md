@@ -2,9 +2,8 @@
 
 ### **Comparison Table**
 
-### **Block Diagram**
 
-## **Comparison Table**
+### **Block Diagram**
 
 # **Main Loop**
 The microcontroller software will be programmed in Atmel Studio 6 using the C language.  
