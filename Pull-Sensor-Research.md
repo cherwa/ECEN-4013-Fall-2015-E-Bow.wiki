@@ -11,9 +11,18 @@
 | String Potentiometer        |      0.59 | Any                |                    2 | $40.00 |
 | Optical Incremental Encoder |       1.1 | 5                  |                 0.13 | $28.00 |
 
-######Option 1
+######Option 1 - String Potentiometer
 The string potentiometer is used in FRC robotics that can be built and assembled   
 through the manufacturer or yourself.  It uses a strong nylon string connected to   
 the potentiometer and a coil spring to bring it back when tension is not applied.    
 3-D parts to house all the parts could either be ordered or printed on your own    
 that the files have already been created.   
+
+######Option 2 - Optical Incremental Encoder
+An incremental optical encoder measures how many times a photodiode peaks with rotation.   
+The mechanism is a disk that consists of windows for light to be detected every time    
+light passes through the slots. The output of the encoder is square wave every time   
+light is detected it outputs a digital 1 (voltage supply) and when no light is detected   
+a 0 (0 VDC). The specific model I have picked out has 8 pulses per revolution.   
+The incremental encoder will tell you what direction the shaft is turning and how   
+fast.
