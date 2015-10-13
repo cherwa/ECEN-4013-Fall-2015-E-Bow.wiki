@@ -92,7 +92,7 @@ ranges. It also provides a shell that would eliminate having to make a case hous
 the speaker. However, this speaker has 2 long stem prongs on the bottom that are   
 geared towards breadboard placement which makes it difficult to mount.  
 
-######Option 3 - OPA134
+######Option 3 - Dynamic Speaker
 This is the largest speaker selection. By using a larger speaker it    
 could make it more predominant on the bow and was intended to give more output.    
 However, it has the same power rating as option 2 and a smaller frequency    
