@@ -15,14 +15,14 @@
 | ILITEK | ILI9340 |       2.2 | 320x240 RGB              | $24.95 |
 | ILITEK | ILI9341 |       2.8 | 240x320 RGB Touch Screen | $29.95 |   
 
-######Option 1
+######Option 1 - ILI9340
 The first choice LCD display is the ILI9340 which is a 2.2” TFT 18 bit  
 display with an SD card slot. This will likely be displayed vertically above the handle of    
 the bow and face the user. I choose this LCD primarily because it has a nice display and    
 it can be easily interfaced with the atmega328 using 4 wire SPI, or 6 wire if you want to    
 use the SD card slot to display images.    
 
-######Option 2
+######Option 2 - ILI9341
 The secondary LCD display is a similar option as above but with a touchscreen. Because 
 There is no use for a touchscreen and  would require many more pins on the microcontroller.  
 
