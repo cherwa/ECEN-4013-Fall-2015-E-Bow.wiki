@@ -1,10 +1,17 @@
 # **Microcontroller**
+![uc](http://i.imgur.com/YgnVTgi.png)   
+#### **Microcontroller Summary**
+|   Brand   |    Model   | Pin Count | Memory |
+|:---------:|:----------:|:---------:|--------|
+| Atmel     | ATMEGA328P |        28 |  32 kB |
+| Fairchild | QSE133     |        32 |  16 kB |
 
-### **Comparison Table**
-
-
-### **Block Diagram**
-
+######Final Decision
+The first microcontroller was chosen because it has more memory than the second.  
+The question arose of an Atmel chip vs a PIC chip, and the reason an Atmel chip   
+was chosen was due to the idea of programming with available libraries.   
+The pinout of the first option is shown below.   
+![uc](http://i.imgur.com/QCShKcE.png)
 # **Main Loop**
 The microcontroller software will be programmed in Atmel Studio 6 using the C language.  
 It will be compiled using the built-in avr_gcc.exe compiler, and will use the -Os flag   
