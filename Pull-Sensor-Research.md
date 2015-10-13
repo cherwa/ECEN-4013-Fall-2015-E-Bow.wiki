@@ -22,8 +22,8 @@ The primary option is the first choice because the hardware is practically built
 we could immediately go to testing when hooked up to a 5V source along with the   
 10K resistor. Even though it is a little pricy, a big issue with the E-Bow is placement   
 and packaging. Having a housing already built could make mounting a lot easier.   
-Another thing to consider with costs is the mechanics of the bow.  Some other designs may   
-consist of having pulleys, but with this design decision, that cost is all included.    
+Another thing to consider with costs is the mechanics of the bow.  Some other designs    
+may consist of having pulleys, but with this design decision, that cost is all included.    
 We don’t want something that will create too much tension since it is a handmade wooden bow.   
 It’s used in robotics with great reviews, so durability doesn’t appear to be an option    
 from other people.  If a string does break, then another string can be replaced by taking   
