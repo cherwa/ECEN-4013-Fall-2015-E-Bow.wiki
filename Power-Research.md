@@ -79,4 +79,16 @@ drilling method.  A one inch diameter 6 inch length bit costs $6.76.
 This method would conceal the battery in an otherwise unused section of the device.   
 
 ######Option 2
-3d printing with ABS filament. 
+3D printing with ABS filament. 
+
+###**Distribution Board Packaging**
+######Option 1
+3D printing with PLA filament.  Cost per spool $39.99.   
+PLA material doesn’t require a heat bed to work with.  The higher material strength allows less    
+chance of needing to fix a broken component.  Wood selection was ruled out due to additional    
+material costs.  PLA material can be used to create casing for other components of the packaging    
+
+block.
+######Option 2
+Making use of cedar and woodworking tools to create a casing.  Placement onto the bow with    
+wood glue.  A 3.5” x 3.5” x 8’ cedar board is approximately $25.   
