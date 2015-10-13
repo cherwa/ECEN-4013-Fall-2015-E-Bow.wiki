@@ -12,8 +12,8 @@ directions
 
 ##**Digital Potentiometer**
 ###*Digital Potentiometer Summary*
-#######Final Decision
-The first digital potentiometer was chosen because it has a larger range (10K vs 5K). With a larger   
-potentiometer, it will be easier to vary the signal going to the IR emitters.   
+######Final Decision
+The first digital potentiometer was chosen because it has a larger range (10K vs 5K).    
+With a larger potentiometer, it will be easier to vary the signal going to the IR emitters.   
 
 ##**IR Receiver**
