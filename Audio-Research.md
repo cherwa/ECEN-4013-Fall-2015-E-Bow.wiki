@@ -16,18 +16,18 @@
 | 4D Systems | SOMO-II Audio Sound Module   |        0.8x0.8 | 32          | $25.00 | 
 | TFT LCD    | ILI9340                      | 2.2 (diagonal) | 4           | $24.95 | 
 
-######Option 1
+######Option 1 -  mircoSD Card Breakout Board+
 The first option selected is the Breakout Board from Adafruit.com. This board can    
 support a 4GB micros which is more than adequate for the file sizes that will be     
 used for the audio. Out of the 3 options considered this is the cheapest selection.
 It is also the medium size considered.    
 
-######Option 2
+######Option 2 - SOMO-II Audio Sound Module 
 The SOMO-II Sound module has higher memory capacity and it slightly smaller than this   
 selection, however it does cost considerably more and is only available from Australia    
 so shipping time is a big concern here.    
  
-######Option 3
+######Option 3 - ILI9340
 Using the SD Card slot on the TFT display board would reduce the surface mounts   
 needed on the bow and less components. However it was decided not to go with   
 this option because it would require 2 people prototyping on the same component   
@@ -42,19 +42,19 @@ and might disrupt the display functions that are included in the visual block.
 | Adafruit   | PAM8302A |   0.6x0.9 | 3                      | Yes            | $3.95 | 
 | Burr-Brown | OPA134   | 1.6x2.6   | 5                      | No             | $2.94 | 
 
-######Option 1
+######Option 1 - LM358N
 The first choice selected is the LM358N Op-amp. This choice was selected as the team   
 has experience using this chip in Experimental Methods. It also has a minimum voltage    
 supply of 3V which is in the range as the team is anticipating using a voltage supply   
 of 5V.      
 
-######Option 2
+######Option 2 - PAM8302A
 Option 2 is an amplifier board that holds a PAM8302A chip that is already pre-built and   
 would not show engineering improvement and modification. This board also takes up a    
 lot of space on the outside of the bow with having to make close connections direct to    
 the speaker.    
 
-######Option 3
+######Option 3 - OPA134
 The OPA134 High Performance Op-Amp would be ideal for operation as it would   
 produce clear amplification with minimal distortion. However, the minimum   
 voltage input for this op-amp is 5V which is our maximum ideal voltage.   
@@ -69,9 +69,9 @@ selection was not used.
 |:----------:|:-----------:|:-------------:|:-------------:|------------------|------------------|:-----:|:-------------:|
 | PUI Audio  | AS01508MR-R |          0.59 |             8 |              1.2 |        900-12000 | $4.15 | Self-Enclosed |
 | Adafruit   | PAM8302A    |           1.1 |             8 |              0.2 |         F0-11000 | $1.85 | Hard Plastic  |
-| Burr-Brown | OPA134      |           1.5 |             8 |             0.25 |        440-20000 | $1.75 | None          |
+| Cover Industrial | Dynamic Speaker      |           1.5 |             8 |             0.25 |        440-20000 | $1.75 | None          |
 
-######Option 1
+######Option 1 - AS01508MR-R
 The first choice speaker selection is the semi-enclosed  0.59" speaker from mouser.com.    
 This speaker is the highest cost for the 3 options considered but has the smallest space    
 and optimal range of frequency. This speaker has a frequency of 900Hz to 12kHz.    
@@ -86,14 +86,13 @@ to be made so that it could be mounted to the bow. This option also has the high
 power rating so in the event of a power surge or malfunction this should prevent    
 the speaker from frying.    
 
-######Option 2
+######Option 2 - PAM8302A
 The 1.1" fully enclosed speaker is a larger size speaker with optimal frequency output    
 ranges. It also provides a shell that would eliminate having to make a case housing for    
 the speaker. However, this speaker has 2 long stem prongs on the bottom that are   
 geared towards breadboard placement which makes it difficult to mount.  
 
-######Option 3
-1.5" Plastic Speaker
+######Option 3 - OPA134
 This is the largest speaker selection. By using a larger speaker it    
 could make it more predominant on the bow and was intended to give more output.    
 However, it has the same power rating as option 2 and a smaller frequency    
