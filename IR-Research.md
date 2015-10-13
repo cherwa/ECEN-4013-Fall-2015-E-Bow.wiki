@@ -14,8 +14,9 @@ directions
 ####*Digital Potentiometer Summary*
 |         Brand        | Max Resistance |
 |:--------------------:|:--------------:|
-| Microchip Technology |           5 kΩ |
 | SparkFun             |          10 kΩ |
+| Microchip Technology |           5 kΩ |
+
 ######Final Decision
 The first digital potentiometer was chosen because it has a larger range (10K vs 5K).    
 With a larger potentiometer, it will be easier to vary the signal going to the IR emitters.   
