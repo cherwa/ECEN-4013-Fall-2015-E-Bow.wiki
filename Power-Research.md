@@ -17,7 +17,7 @@ minute
 
 ##**Distribution Board**
 ![Board](http://i.imgur.com/wt0H7Lv.png)
-####*Converter Summary*
+####**Converter Summary**
 |        Brand        |     Model     | Max Output Current | Efficeincy | Output Voltage Range | Input Voltage Range | Size (mm) |  Cost |
 |:-------------------|:-------------:|:------------------:|:----------:|:--------------------:|:-------------------:|:---------:|:-----:|
 | Diodes Incorporated | PAM2305AAB330 |              4-5 V |      98% |              2.5-5 V |           1.2-5.5 V |   3x3x0.8 | $0.58 |
@@ -39,7 +39,7 @@ Below is the Efficiency vs. Output Current graph for this model.
 
 ##**Battery**
 ![Battery](http://i.imgur.com/6MF7Pvh.png)   
-####*Battery Summary*
+####**Battery Summary**
 | Brand |        Model        |   Input   |  Output |  Weight |  Size (in)  | Capacity |  Cost  | USB Ports |
 |:-----:|:-------------------:|:---------:|:-------:|:-------:|:-----------:|:--------:|:------:|-----------|
 | Anker | Astromini (2nd Gen) | 5 V 0.8 A | 5 V 1 A |    85 g | 3.7x0.9x0.9 | 3350 mAh |  $9.99 |    Single |
@@ -54,7 +54,7 @@ additional features that are unnecessary for the device to function, that only i
 
 ##**Charger**
 ![Charge](http://i.imgur.com/DjfEZfB.png)
-####*Charger Summary*
+####**Charger Summary**
 |    Brand   |                                        Model                                        | Max Current | Voltage Output |  Cost  |
 |:----------:|:-----------------------------------------------------------------------------------:|:-----------:|:--------------:|:------:|
 | Blackberry | 1.80A Micro USBPremium Folding Blade Home Travel Charger OTCBBACC-39343-301-2 1.80A |      1.80 A |          5V DC |  $9.99 |
