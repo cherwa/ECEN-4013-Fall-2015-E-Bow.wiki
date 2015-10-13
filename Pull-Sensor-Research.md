@@ -31,6 +31,6 @@ fast.
    
 This option could cause an issue because I’ve read that encoders could have issues with   
 other light sources and the environment for the bow could be in other lighting conditions.    
-Writing code for the encoder could also be more complicated than measuring a voltage drop.   
-Also, with the incremental encoder it counts versus the string pot where it measures   
-values for all 3600 degrees of rotation.  
+Writing code for the encoder could also be more complicated than measuring a voltage   
+drop. Also, with the incremental encoder it counts versus the string pot where it   
+measures values for all 3600 degrees of rotation.  
