@@ -55,10 +55,11 @@ lot of space on the outside of the bow with having to make close connections dir
 the speaker.    
 
 ######Option 3
-The OPA134 High Performance Op-Amp would be ideal for operation as it would produce    
-clear amplification with minimal distortion. However, the minimum voltage input for    
-this op-amp is 5V which is our maximum ideal voltage. This means the amplifier is    
-geared towards higher voltage projects so this selection was not used.   
+The OPA134 High Performance Op-Amp would be ideal for operation as it would   
+produce clear amplification with minimal distortion. However, the minimum   
+voltage input for this op-amp is 5V which is our maximum ideal voltage.   
+This means the amplifier is geared towards higher voltage projects so this   
+selection was not used.   
 
 ##**Speaker** 
 ![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")
