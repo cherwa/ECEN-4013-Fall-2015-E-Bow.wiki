@@ -45,14 +45,15 @@ Below is the Efficiency vs. Output Current graph for this model.
 | Anker | Astromini (2nd Gen) | 5 V 0.8 A | 5 V 1 A |    85 g | 3.7x0.9x0.9 | 3350 mAh |  $9.99 |    Single |
 | PNY   | PowerPack T6600     |       n/a | 5 V 1 A | 127.5 g | 4.2x2.4x0.9 | 6600 mAh | $19.99 |      Dual |   
 
-######Option 1
+######Option 1 - Astromini (2nd Gen)
 The Anker 2nd Generation Astro mini 3350mAh is the preferred selection due to the minimal weight and size.   
 
-######Option 2
+######Option 2 - PowerPack T6600
 The PNY PowerPack is not a viable option because the dimensions of the device.  It also contains    
 additional features that are unnecessary for the device to function, that only increase its cost.   
 
 ##**Charger**
+![Charge](http://i.imgur.com/DjfEZfB.png)
 ###*Charger Summary*
 |    Brand   |                                        Model                                        | Max Current | Voltage Output |  Cost  |
 |:----------:|:-----------------------------------------------------------------------------------:|:-----------:|:--------------:|:------:|
