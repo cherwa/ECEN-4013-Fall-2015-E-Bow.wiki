@@ -16,8 +16,8 @@ minute
 *Note these are values for the option 1 from each block*   
 
 ##**Distribution Board**
-
-###*Converter Comparison Table*
+![Board](http://i.imgur.com/wt0H7Lv.png)
+###*Converter Summary*
 |        Brand        |     Model     | Max Output Current | Efficeincy | Output Voltage Range | Input Voltage Range | Size (mm) |  Cost |
 |:-------------------|:-------------:|:------------------:|:----------:|:--------------------:|:-------------------:|:---------:|:-----:|
 | Diodes Incorporated | PAM2305AAB330 |              4-5 V |      98% |              2.5-5 V |           1.2-5.5 V |   3x3x0.8 | $0.58 |
@@ -36,3 +36,34 @@ higher cost with more pins to soldier.  This is why it is a secondary choice.
 Below is the Efficiency vs. Output Current graph for this model.    
 ![Op2](http://i.imgur.com/hFoscFe.png)   
 [Source](http://www.ti.com/lit/ds/symlink/tps63001.pdf)   
+
+##**Battery**
+![Battery](http://i.imgur.com/6MF7Pvh.png)   
+###*Battery Summary*
+| Brand |        Model        |   Input   |  Output |  Weight |  Size (in)  | Capacity |  Cost  | USB Ports |
+|:-----:|:-------------------:|:---------:|:-------:|:-------:|:-----------:|:--------:|:------:|-----------|
+| Anker | Astromini (2nd Gen) | 5 V 0.8 A | 5 V 1 A |    85 g | 3.7x0.9x0.9 | 3350 mAh |  $9.99 |    Single |
+| PNY   | PowerPack T6600     |       n/a | 5 V 1 A | 127.5 g | 4.2x2.4x0.9 | 6600 mAh | $19.99 |      Dual |   
+
+######Option 1
+The Anker 2nd Generation Astro mini 3350mAh is the preferred selection due to the minimal weight and size.   
+
+######Option 2
+The PNY PowerPack is not a viable option because the dimensions of the device.  It also contains    
+additional features that are unnecessary for the device to function, that only increase its cost.   
+
+##**Charger**
+###*Charger Summary*
+|    Brand   |                                        Model                                        | Max Current | Voltage Output |  Cost  |
+|:----------:|:-----------------------------------------------------------------------------------:|:-----------:|:--------------:|:------:|
+| Blackberry | 1.80A Micro USBPremium Folding Blade Home Travel Charger OTCBBACC-39343-301-2 1.80A |      1.80 A |          5V DC |  $9.99 |
+| Blackberry | Folding Blade Charger OTCBBACC-39343-301-1 1.80A                                    |      1.80 A |          5V DC | $11.90 |
+
+######Option 1 - Folding Blade Home Travel Charger
+The Blackberry 1.80A Micro USB Premium Folding Blade Home Travel Charger is the   
+preferred option.  Has the same features as the second option at a lower cost.   
+   
+
+######Option 2 - Folding Blade Charger
+The Blackberry Folding Blade Charger has the required Micro-USB connection needed to recharge the power pack   
+but costs more than the first option, therefore, it was not selected.
