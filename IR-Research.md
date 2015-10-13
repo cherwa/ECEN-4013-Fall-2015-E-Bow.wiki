@@ -7,7 +7,7 @@ directions
 >- At full strength the bow should have a range of at least 100 ft with a spread of <10°
 
 ##**Short Range Emitter**
-![SRE](http://imgur.com/0vjnqEz)
+![SRE](http://i.imgur.com/0vjnqEz.png)
 ####**Short Range Emitter Summary**
 |    Brand   |   Model   | Wavelength | Beam Angle |
 |:----------:|:---------:|:----------:|:----------:|
@@ -20,7 +20,7 @@ Either will work, but for accuracy's sake option 1 will be chosen.
 ##**Long Range Emitter**
 
 ##**Long Range Emitter**
-![LRE](http://imgur.com/2e20bYB)
+![LRE](http://i.imgur.com/2e20bYB.png)
 ####**Long Range Emitter Summary**
 |  Brand |   Model   | Wavelength | Beam Angle |
 |:------:|:---------:|:----------:|:----------:|
