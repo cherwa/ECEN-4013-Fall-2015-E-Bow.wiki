@@ -27,6 +27,12 @@ The SOMO-II Sound module has higher memory capacity and it slightly smaller than
 selection, however it does cost considerably more and is only available from Australia    
 so shipping time is a big concern here.    
  
+######Option 3
+Using the SD Card slot on the TFT display board would reduce the surface mounts needed   
+on the bow and less components. However it was decided not to go with this option   
+because it would require 2 people prototyping on the same component and might disrupt   
+the display functions that are included in the visual block.   
+
 ##**Amplifier**
 ![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")
 ####**Amplifier Summary**
@@ -47,6 +53,12 @@ Option 2 is an amplifier board that holds a PAM8302A chip that is already pre-bu
 would not show engineering improvement and modification. This board also takes up a    
 lot of space on the outside of the bow with having to make close connections direct to    
 the speaker.    
+
+######Option 3
+The OPA134 High Performance Op-Amp would be ideal for operation as it would produce    
+clear amplification with minimal distortion. However, the minimum voltage input for    
+this op-amp is 5V which is our maximum ideal voltage. This means the amplifier is    
+geared towards higher voltage projects so this selection was not used.   
 
 ##**Speaker** 
 ![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")
@@ -72,3 +84,16 @@ option for the non-enclosed 1.5" from Adafruit is used then a 3D printed case wo
 to be made so that it could be mounted to the bow. This option also has the highest    
 power rating so in the event of a power surge or malfunction this should prevent    
 the speaker from frying.    
+
+######Option 2
+The 1.1" fully enclosed speaker is a larger size speaker with optimal frequency output    
+ranges. It also provides a shell that would eliminate having to make a case housing for    
+the speaker. However, this speaker has 2 long stem prongs on the bottom that are geared    
+towards breadboard placement which makes it difficult to mount.  
+
+######Option 3
+1.5" Plastic Speaker
+This is the largest speaker selection. By using a larger speaker it could make it more    
+predominant on the bow and was intended to give more output. However, it has the same   
+power rating as option 2 and a smaller frequency range. The casing for this size would   
+also make it difficult to find placement on the face of the bow.   
