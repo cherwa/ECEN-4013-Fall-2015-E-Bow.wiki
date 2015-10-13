@@ -22,7 +22,7 @@ that the files have already been created.
 An incremental optical encoder measures how many times a photodiode peaks with    
 rotation. The mechanism is a disk that consists of windows for light to be detected every   
 time light passes through the slots. The output of the encoder is square wave every time    
-light is detected it outputs a digital 1 (voltage supply) and when no light is detected   
-a 0 (0 VDC). The specific model I have picked out has 8 pulses per revolution.   
+light is detected it outputs a digital 1 (5 VDC) and when no light is detected   
+a digital 0 (0 VDC). The specific model I have picked out has 8 pulses per revolution.   
 The incremental encoder will tell you what direction the shaft is turning and how   
 fast.
