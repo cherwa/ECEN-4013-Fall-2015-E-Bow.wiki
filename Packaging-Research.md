@@ -1,9 +1,9 @@
 ## **Packaging Research**
 
 ####**Packaging Requirements**   
-> 3. Form Factor and Casing   
-> 3.1. The E-Bow must be easily carried and light enough for any hero to use   
-> 3.2. The bow should not be connected to anything while in use   
+> Form Factor and Casing   
+> - The E-Bow must be easily carried and light enough for any hero to use   
+> - The bow should not be connected to anything while in use   
 
 ####Speaker Casing
 Primary casing, depending on which speaker is chosen, should conceptually look   
