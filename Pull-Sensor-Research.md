@@ -1,4 +1,5 @@
 # **Pull Sensor Research**
+![Pull](http://i.imgur.com/I1gAzJ3m.png "String Potentiometer")
 
 ##**Pull Sensor Requirements**
 >Attacking
