@@ -70,8 +70,13 @@ The Blackberry Folding Blade Charger has the required Micro-USB connection neede
 recharge the power pack but costs more than the first option, therefore, it was not selected.
 
 ##**Power Packaging**   
-###*Battery Packaging*
+###**Battery Packaging**
 ######Option 1 
 Mounting the bow into a drill press at about a 10 degree angle.  Drilling a 1” hole about 3.8    
 inches deep.  Slide the battery into place and cover with a small cloth.  Multiple bit sizes to    
-accomplish this if required.   
+accomplish this if required. The primary selection consists of the drilling method.  A one inch   
+diameter 6 inch length bit costs $6.76.  This method would conceal the battery in an otherwise   
+unused section of the device.   
+
+######Option 2
+3d printing with ABS filament. 
