@@ -69,7 +69,7 @@ preferred option.  Has the same features as the second option at a lower cost.
 The Blackberry Folding Blade Charger has the required Micro-USB connection needed to    
 recharge the power pack but costs more than the first option, therefore, it was not selected.
 
-##**Power Packaging*
+##**Power Packaging**   
 ###*Battery Packaging*
 ######Option 1 
 Mounting the bow into a drill press at about a 10 degree angle.  Drilling a 1” hole about 3.8    
