@@ -44,3 +44,6 @@ other light sources and the environment for the bow could be in other lighting c
 Writing code for the encoder could also be more complicated than measuring a voltage   
 drop. Also, with the incremental encoder it counts versus the string pot where it   
 measures values for all 360 degrees of rotation.  
+
+##**Pull Sensor Software Flowchart**
+![Pull](http://i.imgur.com/IRnw8Qj.png "Pull Sensor Software Flowchart")
