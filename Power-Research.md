@@ -89,5 +89,5 @@ less chance of needing to fix a broken component.  Wood selection was ruled out 
 additional material costs.  PLA material can be used to create casing for other    
 components of the packaging block.   
 ######Option 2
-Making use of cedar and woodworking tools to create a casing.  Placement onto the bow with    
-wood glue.  A 3.5” x 3.5” x 8’ cedar board is approximately $25.   
+Making use of cedar and woodworking tools to create a casing.  Placement onto the bow    
+with wood glue.  A 3.5” x 3.5” x 8’ cedar board is approximately $25.   
