@@ -18,6 +18,8 @@ the potentiometer and a coil spring to bring it back when tension is not applied
 3-D parts to house all the parts could either be ordered or printed on your own    
 that the files have already been created.   
 
+
+
 ######Option 2 - Optical Incremental Encoder
 An incremental optical encoder measures how many times a photodiode peaks with    
 rotation. The mechanism is a disk that consists of windows for light to be detected every   
@@ -26,3 +28,9 @@ light is detected it outputs a digital 1 (5 VDC) and when no light is detected
 a digital 0 (0 VDC). The specific model I have picked out has 8 pulses per revolution.   
 The incremental encoder will tell you what direction the shaft is turning and how   
 fast.
+   
+This option could cause an issue because I’ve read that encoders could have issues with   
+other light sources and the environment for the bow could be in other lighting conditions.    
+Writing code for the encoder could also be more complicated than measuring a voltage drop.   
+Also, with the incremental encoder it counts versus the string pot where it measures   
+values for all 3600 degrees of rotation.  
