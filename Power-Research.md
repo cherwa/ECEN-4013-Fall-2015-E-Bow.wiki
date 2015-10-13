@@ -26,4 +26,11 @@ minute
 ######Option 1 - PAM2305AAB330
 Option one is selected due to the efficiency of operation of the buck converter over the boost-
 buck at 100mA.  Smaller size is also a benefit.  The final board size in both cases expect 
-dimensions of (2.5”L x 3”W x 1.2H”).
+dimensions of (2.5”L x 3”W x 1.2H”). Below is the Efficiency vs. Output Current graph for this model.   
+![Op1](http://i.imgur.com/BiA6IQB.png) 
+
+######Option 2 - TPS63000DRCR
+The TPS chip selection has a lower output efficiency. The TPS chip also has a much higher    
+cost with more pins to soldier.  This is why it is a secondary choice.
+Below is the Efficiency vs. Output Current graph for this model.    
+![Op2](http://i.imgur.com/hFoscFe.png)
