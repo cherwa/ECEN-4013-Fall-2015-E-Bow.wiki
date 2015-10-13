@@ -89,8 +89,8 @@ the speaker from frying.
 ######Option 2
 The 1.1" fully enclosed speaker is a larger size speaker with optimal frequency output    
 ranges. It also provides a shell that would eliminate having to make a case housing for    
-the speaker. However, this speaker has 2 long stem prongs on the bottom that are geared    
-towards breadboard placement which makes it difficult to mount.  
+the speaker. However, this speaker has 2 long stem prongs on the bottom that are   
+geared towards breadboard placement which makes it difficult to mount.  
 
 ######Option 3
 1.5" Plastic Speaker
