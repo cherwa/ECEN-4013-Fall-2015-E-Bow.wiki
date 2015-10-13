@@ -80,7 +80,7 @@ This method would conceal the battery in an otherwise unused section of the devi
 
 ######Option 2
 3D printing with ABS filament. 
-
+_____
 ###**Distribution Board Packaging**
 ######Option 1
 3D printing with PLA filament.  Cost per spool $39.99.   
