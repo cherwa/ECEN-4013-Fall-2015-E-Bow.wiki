@@ -31,8 +31,8 @@ dimensions of (2.5”L x 3”W x 1.2H”). Below is the Efficiency vs. Output Cu
 [Source](http://www.diodes.com/_files/datasheets/PAM2305.pdf)   
 
 ######Option 2 - TPS63000DRCR
-The TPS chip selection has a lower output efficiency. The TPS chip also has a much higher    
-cost with more pins to soldier.  This is why it is a secondary choice.
+The TPS chip selection has a lower output efficiency. The TPS chip also has a much   
+higher cost with more pins to soldier.  This is why it is a secondary choice.   
 Below is the Efficiency vs. Output Current graph for this model.    
 ![Op2](http://i.imgur.com/hFoscFe.png)   
 [Source](http://www.ti.com/lit/ds/symlink/tps63001.pdf)   
