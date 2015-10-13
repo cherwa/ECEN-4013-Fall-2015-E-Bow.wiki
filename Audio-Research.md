@@ -28,10 +28,10 @@ selection, however it does cost considerably more and is only available from Aus
 so shipping time is a big concern here.    
  
 ######Option 3
-Using the SD Card slot on the TFT display board would reduce the surface mounts needed   
-on the bow and less components. However it was decided not to go with this option   
-because it would require 2 people prototyping on the same component and might disrupt   
-the display functions that are included in the visual block.   
+Using the SD Card slot on the TFT display board would reduce the surface mounts   
+needed on the bow and less components. However it was decided not to go with   
+this option because it would require 2 people prototyping on the same component   
+and might disrupt the display functions that are included in the visual block.   
 
 ##**Amplifier**
 ![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")
