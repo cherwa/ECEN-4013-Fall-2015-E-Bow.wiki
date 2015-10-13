@@ -65,5 +65,5 @@ preferred option.  Has the same features as the second option at a lower cost.
    
 
 ######Option 2 - Folding Blade Charger
-The Blackberry Folding Blade Charger has the required Micro-USB connection needed to recharge the power pack   
-but costs more than the first option, therefore, it was not selected.
+The Blackberry Folding Blade Charger has the required Micro-USB connection needed to    
+recharge the power pack but costs more than the first option, therefore, it was not selected.
