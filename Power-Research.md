@@ -84,9 +84,10 @@ This method would conceal the battery in an otherwise unused section of the devi
 ###**Distribution Board Packaging**
 ######Option 1
 3D printing with PLA filament.  Cost per spool $39.99.   
-PLA material doesn’t require a heat bed to work with.  The higher material strength allows less    
-chance of needing to fix a broken component.  Wood selection was ruled out due to additional    
-material costs.  PLA material can be used to create casing for other components of the packaging    
+PLA material doesn’t require a heat bed to work with.  The higher material strength allows   
+less chance of needing to fix a broken component.  Wood selection was ruled out due to    
+additional material costs.  PLA material can be used to create casing for other components    
+of the packaging.   
 
 block.
 ######Option 2
