@@ -1,5 +1,5 @@
 # **Pull Sensor Research**
-![Pull](http://i.imgur.com/I1gAzJ3m.png "String Potentiometer")
+![Pull](http://i.imgur.com/I1gAzJ3m.png "String Potentiometer")   
 http://files.andymark.com/am-2674_assembled.jpg   
 
 ##**Pull Sensor Requirements**
