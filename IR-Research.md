@@ -7,7 +7,8 @@ directions
 >- At full strength the bow should have a range of at least 100 ft with a spread of <10°
 
 ##**Short Range Emitter**
-![SRE](http://i.imgur.com/0vjnqEz.png)
+![SRE](http://i.imgur.com/0vjnqEz.png)   
+http://www.mouser.com/images/osramoptosemiconductor/lrg/SFH4846_DSL.JPG   
 ####**Short Range Emitter Summary**
 |    Brand   |   Model   | Wavelength | Beam Angle |
 |:----------:|:---------:|:----------:|:----------:|
@@ -20,7 +21,8 @@ Either will work, but for accuracy's sake option 1 will be chosen.
 ##**Long Range Emitter**
 
 ##**Long Range Emitter**
-![LRE](http://i.imgur.com/2e20bYB.png)
+![LRE](http://i.imgur.com/2e20bYB.png)   
+http://uk.farnell.com/productimages/standard/en_GB/42731191.jpg   
 ####**Long Range Emitter Summary**
 |  Brand |   Model   | Wavelength | Beam Angle |
 |:------:|:---------:|:----------:|:----------:|
@@ -44,7 +46,8 @@ The first digital potentiometer was chosen because it has a larger range (10K vs
 With a larger potentiometer, it will be easier to vary the signal going to the IR emitters.   
 
 ##**IR Receiver**
-![IR](http://i.imgur.com/MBSHrPg.png)
+![IR](http://i.imgur.com/MBSHrPg.png)   
+http://www.mouser.com/images/microsites/lbrmold.jpg   
 ####**IR Receiver Summary**
 |   Brand   |   Model   | Carrier Frequency | Cost  |
 |:---------:|:---------:|:-----------------:|-------|
