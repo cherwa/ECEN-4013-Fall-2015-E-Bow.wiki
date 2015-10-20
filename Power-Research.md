@@ -16,7 +16,8 @@ minute
 *Note these are values for the option 1 from each block*   
 
 ##**Distribution Board**
-![Board](http://i.imgur.com/wt0H7Lv.png)
+![Board](http://i.imgur.com/wt0H7Lv.png)   
+http://media.digikey.com/Renders/Diodes%20Renders/SOT-23-5%20Thin,%20TSOT-23-5_sml.jpg   
 ####**Converter Summary**
 |        Brand        |     Model     | Max Output Current | Efficeincy | Output Voltage Range | Input Voltage Range | Size (mm) |  Cost |
 |:-------------------|:-------------:|:------------------:|:----------:|:--------------------:|:-------------------:|:---------:|:-----:|
@@ -39,6 +40,7 @@ Below is the Efficiency vs. Output Current graph for this model.
 
 ##**Battery**
 ![Battery](http://i.imgur.com/6MF7Pvh.png)   
+http://ecx.images-amazon.com/images/I/517i7OAAn-L._SL1000_.jpg   
 ####**Battery Summary**
 | Brand |        Model        |   Input   |  Output |  Weight |  Size (in)  | Capacity |  Cost  | USB Ports |
 |:-----:|:-------------------:|:---------:|:-------:|:-------:|:-----------:|:--------:|:------:|-----------|
@@ -53,7 +55,8 @@ The PNY PowerPack is not a viable option because the dimensions of the device.  
 additional features that are unnecessary for the device to function, that only increase its cost.   
 
 ##**Charger**
-![Charge](http://i.imgur.com/DjfEZfB.png)
+![Charge](http://i.imgur.com/DjfEZfB.png)   
+http://ecx.images-amazon.com/images/I/41qJJ1S9PoL.jpg   
 ####**Charger Summary**
 |    Brand   |                                        Model                                        | Max Current | Voltage Output |  Cost  |
 |:----------:|:-----------------------------------------------------------------------------------:|:-----------:|:--------------:|:------:|
