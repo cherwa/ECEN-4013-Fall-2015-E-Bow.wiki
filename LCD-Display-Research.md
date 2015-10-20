@@ -1,6 +1,6 @@
 ## **LCD Display Research**
-![LCD](http://i.imgur.com/YLhCfsS.png "LCD Display")   
-
+![LCD](http://i.imgur.com/YLhCfsS.png "LCD Display")    
+https://www.adafruit.com/images/970x728/1480-00.jpg   
 ####**Visual Requirements**
 >Visual Indication   
 >- The E-bow should indicate its own health   
