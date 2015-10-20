@@ -8,7 +8,8 @@
 >  - It must also indicate when it is in cool down   
 
 ##**SD Card Reader**
-![SD](http://i.imgur.com/gS4MMu0.png "SD Card Reader")
+![SD](http://i.imgur.com/gS4MMu0.png "SD Card Reader")   
+http://www.adafruit.com/images/970x728/254-05.jpg   
 ####**SD Card Reader Summary**
 |    Brand   |             Model            |    Size (in)   | Memory (GB) |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
@@ -34,7 +35,8 @@ this option because it would require 2 people prototyping on the same component
 and might disrupt the display functions that are included in the visual block.   
 
 ##**Amplifier**
-![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")
+![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")   
+http://s3.amazonaws.com/emimg/Products/NN-192/1S.JPG   
 ####**Amplifier Summary**
 |    Brand   |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
 |:----------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
@@ -62,8 +64,8 @@ This means the amplifier is geared towards higher voltage projects so this
 selection was not used.   
 
 ##**Speaker** 
-![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")
-
+![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")   
+http://www.mouser.com/images/puiaudio/lrg/as01508mr-r_spl.jpg   
 ####**Speaker Summary**
 |    Brand   |    Model    | Diameter (in) | Impedance (Ω) | Power Rating (W) | Freq. Range (Hz) | Price |     Casing    |
 |:----------:|:-----------:|:-------------:|:-------------:|------------------|------------------|:-----:|:-------------:|
