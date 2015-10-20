@@ -1,5 +1,6 @@
 # **Microcontroller**
-![uc](http://i.imgur.com/YgnVTgi.png)   
+![uc](http://i.imgur.com/YgnVTgi.png)  
+https://en.wikipedia.org/wiki/ATmega328#/media/File:ATMEGA328P-PU.jpg   
 #### **Microcontroller Summary**
 |   Brand   |    Model   | Pin Count | Memory |
 |:---------:|:----------:|:---------:|--------|
@@ -12,6 +13,7 @@ The question arose of an Atmel chip vs a PIC chip, and the reason an Atmel chip
 was chosen was due to the idea of programming with available libraries.   
 The pinout of the first option is shown below.   
 ![uc](http://i.imgur.com/QCShKcE.png)
+http://2.bp.blogspot.com/-87NJwYnX5bA/U3co8YXcPtI/AAAAAAAAEWw/ppWxW4MycgM/s1600/23.PNG
 # **Main Loop**
 The microcontroller software will be programmed in Atmel Studio 6 using the C language.  
 It will be compiled using the built-in avr_gcc.exe compiler, and will use the -Os flag   
