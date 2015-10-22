@@ -1,6 +1,7 @@
 ## **LCD Display Research**
 ![LCD](http://i.imgur.com/YLhCfsS.png "LCD Display")    
-https://www.adafruit.com/images/970x728/1480-00.jpg   
+Picture: https://www.adafruit.com/images/970x728/1480-00.jpg   
+Datasheet: [ILI9340](http://www.displaytech-us.com/sites/default/files/driver-ic-data-sheet/Ilitek-ILI9340.pdf)
 ####**Visual Requirements**
 >Visual Indication   
 >- The E-bow should indicate its own health   
