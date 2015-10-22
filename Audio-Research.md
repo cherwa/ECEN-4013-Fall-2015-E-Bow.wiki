@@ -9,11 +9,12 @@
 
 ##**SD Card Reader**
 ![SD](http://i.imgur.com/gS4MMu0.png "SD Card Reader")   
-http://www.adafruit.com/images/970x728/254-05.jpg   
+Picture: http://www.adafruit.com/images/970x728/254-05.jpg   
+Datasheet: [microSD Card Breakout Board+ (See Description)](https://www.adafruit.com/products/254)  
 ####**SD Card Reader Summary**
 |    Brand   |             Model            |    Size (in)   | Memory (GB) |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
-| Adafruit   | mircoSD Card Breakout Board+ |         1x1.25 | 4           | $14.95 |
+| Adafruit   | microSD Card Breakout Board+ |         1x1.25 | 4           | $14.95 |
 | 4D Systems | SOMO-II Audio Sound Module   |        0.8x0.8 | 32          | $25.00 | 
 | TFT LCD    | ILI9340                      | 2.2 (diagonal) | 4           | $24.95 | 
 
@@ -36,7 +37,8 @@ and might disrupt the display functions that are included in the visual block.
 
 ##**Amplifier**
 ![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")   
-http://s3.amazonaws.com/emimg/Products/NN-192/1S.JPG   
+Picture: http://s3.amazonaws.com/emimg/Products/NN-192/1S.JPG   
+Datasheet: [LM358N](http://www.ti.com/product/LM358-N/datasheet)  
 ####**Amplifier Summary**
 |    Brand   |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
 |:----------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
@@ -65,7 +67,8 @@ selection was not used.
 
 ##**Speaker** 
 ![Speaker](http://i.imgur.com/2v4soE2.png "Speaker")   
-http://www.mouser.com/images/puiaudio/lrg/as01508mr-r_spl.jpg   
+Picture: http://www.mouser.com/images/puiaudio/lrg/as01508mr-r_spl.jpg   
+Datasheet: [AS01508MR-R](http://www.mouser.com/ds/2/334/AS01508MR-R-17390.pdf)
 ####**Speaker Summary**
 |    Brand   |    Model    | Diameter (in) | Impedance (Ω) | Power Rating (W) | Freq. Range (Hz) | Price |     Casing    |
 |:----------:|:-----------:|:-------------:|:-------------:|------------------|------------------|:-----:|:-------------:|
