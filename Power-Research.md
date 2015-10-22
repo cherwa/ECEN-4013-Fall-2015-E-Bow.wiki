@@ -17,7 +17,8 @@ minute
 
 ##**Distribution Board**
 ![Board](http://i.imgur.com/wt0H7Lv.png)   
-http://media.digikey.com/Renders/Diodes%20Renders/SOT-23-5%20Thin,%20TSOT-23-5_sml.jpg   
+Picture: http://media.digikey.com/Renders/Diodes%20Renders/SOT-23-5%20Thin,%20TSOT-23-5_sml.jpg   
+Datasheet: [PAM2305AAB330](http://www.alldatasheet.com/datasheet-pdf/pdf/246382/PAM/PAM2305AAB330.html)   
 ####**Converter Summary**
 |        Brand        |     Model     | Max Output Current | Efficeincy | Output Voltage Range | Input Voltage Range | Size (mm) |  Cost |
 |:-------------------|:-------------:|:------------------:|:----------:|:--------------------:|:-------------------:|:---------:|:-----:|
@@ -40,7 +41,8 @@ Below is the Efficiency vs. Output Current graph for this model.
 
 ##**Battery**
 ![Battery](http://i.imgur.com/6MF7Pvh.png)   
-http://ecx.images-amazon.com/images/I/517i7OAAn-L._SL1000_.jpg   
+Picture: http://ecx.images-amazon.com/images/I/517i7OAAn-L._SL1000_.jpg   
+Datasheet: [Anker 2nd Generation Astro Mini](http://www.ianker.com/support/79AN7913S-B2A)  
 ####**Battery Summary**
 | Brand |        Model        |   Input   |  Output |  Weight |  Size (in)  | Capacity |  Cost  | USB Ports |
 |:-----:|:-------------------:|:---------:|:-------:|:-------:|:-----------:|:--------:|:------:|-----------|
@@ -56,11 +58,12 @@ additional features that are unnecessary for the device to function, that only i
 
 ##**Charger**
 ![Charge](http://i.imgur.com/DjfEZfB.png)   
-http://ecx.images-amazon.com/images/I/41qJJ1S9PoL.jpg   
+Picture: http://ecx.images-amazon.com/images/I/41qJJ1S9PoL.jpg   
+Datasheet: [1.80A Micro USBPremium Folding Blade Home Travel Charger OTCBB ACC-39343-301-2](http://www.amazon.com/BlackBerry-ACC-39343-301-Original-Micro-USB-Blackberry/dp/B005OD89MY)   
 ####**Charger Summary**
 |    Brand   |                                        Model                                        | Max Current | Voltage Output |  Cost  |
 |:----------:|:-----------------------------------------------------------------------------------:|:-----------:|:--------------:|:------:|
-| Blackberry | 1.80A Micro USBPremium Folding Blade Home Travel Charger OTCBBACC-39343-301-2 1.80A |      1.80 A |          5V DC |  $9.99 |
+| Blackberry | 1.80A Micro USBPremium Folding Blade Home Travel Charger OTCBB ACC-39343-301-2 |      1.80 A |          5V DC |  $9.99 |
 | Blackberry | Folding Blade Charger OTCBBACC-39343-301-1 1.80A                                    |      1.80 A |          5V DC | $11.90 |
 
 ######Option 1 - Folding Blade Home Travel Charger
