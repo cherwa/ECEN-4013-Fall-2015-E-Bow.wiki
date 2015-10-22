@@ -8,7 +8,8 @@ directions
 
 ##**Short Range Emitter**
 ![SRE](http://i.imgur.com/0vjnqEz.png)   
-http://www.mouser.com/images/osramoptosemiconductor/lrg/SFH4846_DSL.JPG   
+Picture: http://www.mouser.com/images/osramoptosemiconductor/lrg/SFH4846_DSL.JPG   
+Datasheet: [SFH 4866](http://www.osram-os.com/Graphics/XPic8/00158932_0.pdf/SFH%204846,%20Lead%20(Pb)%20Free%20Product%20-%20RoHS%20Compliant.pdf)    
 ####**Short Range Emitter Summary**
 |    Brand   |   Model   | Wavelength | Beam Angle |
 |:----------:|:---------:|:----------:|:----------:|
@@ -22,7 +23,8 @@ Either will work, but for accuracy's sake option 1 will be chosen.
 
 ##**Long Range Emitter**
 ![LRE](http://i.imgur.com/2e20bYB.png)   
-http://uk.farnell.com/productimages/standard/en_GB/42731191.jpg   
+Picture: http://uk.farnell.com/productimages/standard/en_GB/42731191.jpg   
+Datasheet: [TSAL5100](http://www.farnell.com/datasheets/138765.pdf)   
 ####**Long Range Emitter Summary**
 |  Brand |   Model   | Wavelength | Beam Angle |
 |:------:|:---------:|:----------:|:----------:|
@@ -47,7 +49,8 @@ With a larger potentiometer, it will be easier to vary the signal going to the I
 
 ##**IR Receiver**
 ![IR](http://i.imgur.com/MBSHrPg.png)   
-http://www.mouser.com/images/microsites/lbrmold.jpg   
+Picture: http://www.mouser.com/images/microsites/lbrmold.jpg   
+Datasheet: [TSOP34156](https://www.pololu.com/file/0J19/TSOP34156.pdf)   
 ####**IR Receiver Summary**
 |   Brand   |   Model   | Carrier Frequency | Cost  |
 |:---------:|:---------:|:-----------------:|-------|
