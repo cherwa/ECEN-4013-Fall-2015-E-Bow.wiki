@@ -59,7 +59,7 @@ additional features that are unnecessary for the device to function, that only i
 ##**Charger**
 ![Charge](http://i.imgur.com/DjfEZfB.png)   
 Picture: http://ecx.images-amazon.com/images/I/41qJJ1S9PoL.jpg   
-Datasheet: [1.80A Micro USBPremium Folding Blade Home Travel Charger OTCBB ACC-39343-301-2](http://www.amazon.com/BlackBerry-ACC-39343-301-Original-Micro-USB-Blackberry/dp/B005OD89MY)   
+Datasheet: [Folding Blade Home Travel Charger OTCBB ACC-39343-301-2 (See Product Description)](http://www.amazon.com/BlackBerry-ACC-39343-301-Original-Micro-USB-Blackberry/dp/B005OD89MY)   
 ####**Charger Summary**
 |    Brand   |                                        Model                                        | Max Current | Voltage Output |  Cost  |
 |:----------:|:-----------------------------------------------------------------------------------:|:-----------:|:--------------:|:------:|
