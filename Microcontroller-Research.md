@@ -1,6 +1,7 @@
 # **Microcontroller**
 ![uc](http://i.imgur.com/YgnVTgi.png)  
-https://en.wikipedia.org/wiki/ATmega328#/media/File:ATMEGA328P-PU.jpg   
+Picture:  https://en.wikipedia.org/wiki/ATmega328#/media/File:ATMEGA328P-PU.jpg   
+Datasheet:  [ATMEGA328P](http://www.atmel.com/images/atmel-8271-8-bit-avr-microcontroller-atmega48a-48pa-88a-88pa-168a-168pa-328-328p_datasheet_complete.pdf)
 #### **Microcontroller Summary**
 |   Brand   |    Model   | Pin Count | Memory |
 |:---------:|:----------:|:---------:|--------|
