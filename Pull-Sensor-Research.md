@@ -1,7 +1,7 @@
 # **Pull Sensor Research**
 ![Pull](http://i.imgur.com/I1gAzJ3m.png "String Potentiometer")   
-http://files.andymark.com/am-2674_assembled.jpg   
-
+Picture: http://files.andymark.com/am-2674_assembled.jpg   
+Datasheet: [String Pot](http://www.andymark.com/product-p/am-2674.htm)
 ##**Pull Sensor Requirements**
 >Attacking
 >- The Bow must recognize when the hero nocks an arrow, and how far back the hero draws the arrow
