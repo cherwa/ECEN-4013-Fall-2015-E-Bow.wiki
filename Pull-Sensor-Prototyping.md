@@ -1,6 +1,6 @@
 ## **Pull Sensor Prototyping**
 The pull sensor block was prototyped by Trevor Eckert, and he also wrote and compiled the pull sensor logic.   
-
+The same AndyMark String Potentiometer was used that was researched earlier for this block. 
 ####**Block Diagram**
 ![Block](http://i.imgur.com/hG6eGLV.png)
 ####**Hardware Inputs**
@@ -27,4 +27,6 @@ The Red LED represents the bow being knocked (the string potentiometer starting 
 
 ####**Prototype Testing Outputs**
 ![ADC](http://i.imgur.com/HwH3h2b.png)
+This graph represents the voltage across the ADC pin as the string potentiometer is pulled, increasing the resistance between the source voltage and the pin.   
 ![Discrete](http://i.imgur.com/qIwoiLE.png)
+This graph represents all the discrete digitized values that are read in over the ADC pin into the software. The range is from a little above 450 to 200.
