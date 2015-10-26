@@ -1,6 +1,5 @@
 ## **Pull Sensor Prototyping**
-The pull sensor block was prototyped by Trevor Eckert, and he also wrote and compiled the pull sensor logic.   
-The same AndyMark String Potentiometer was used that was researched earlier for this block. 
+The pull sensor block was prototyped by Trevor Eckert, and he also wrote and compiled the pull sensor logic. The same AndyMark String Potentiometer was used that was researched earlier for this block. 
 ####**Block Diagram**
 ![Block](http://i.imgur.com/hG6eGLV.png)
 ####**Hardware Inputs**
