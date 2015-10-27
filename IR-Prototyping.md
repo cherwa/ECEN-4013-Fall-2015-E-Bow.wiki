@@ -29,4 +29,3 @@ Nick Ritchie completed the prototyping for the IR hardware and software. The har
 ![Imgur](http://i.imgur.com/yl3ud36.jpg)   
 ![Imgur](http://i.imgur.com/pXJYvWX.jpg)   
 The dark LED is the long range emitter, controlled by the IR software that emits a 56 kHz signal. The black square with 3 pins is the IR receiver, which is programmed to receive 56 kHz stun, damage, and heal packets.
-####**Prototype Testing Outputs**
