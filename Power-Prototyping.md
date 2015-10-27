@@ -54,8 +54,11 @@ Jarod Feller completed the power block prototyping. All components used were the
 ####**Prototyping Picture**
 
 ##**Power Packaging**
+All power packaging parts are 3-D printed.   
 ####**3-D Printing Material**
-
+|                   Item                   | Quantity |
+|:----------------------------------------:|:--------:|
+| Items Quantity PLA Filament 1.75mm 0.5kg | 1        |
 ####**Handle**
 ![Imgur](http://i.imgur.com/sa0jzH2.png)   
 This handle will go on the wooden frame of the bow to house the battery. The user's hand will slide into the gap and hold on to the bow.   
