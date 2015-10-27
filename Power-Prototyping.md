@@ -65,6 +65,18 @@ This handle will go on the wooden frame of the bow to house the battery. The use
 ####**Mounting Cap**
 ![Imgur](http://i.imgur.com/hpNK9Ze.png)     
 This is the CAD drawing of the mounting cap, meant to go over the battery with a hole for the USB connector.   
+#####Dimensions
+|      Function Name     | Description  |
+|:----------------------:|:------------:|
+| Width                  | 1.1 in       |
+| Length                 | 3.617 in     |
+| Height                 | 5.876 in     |
+| Mounting hole diameter | 0.2 in       |
+| Cylinder Diameter      | 0.9375 in    |
+| Clip Length            | 0.396 in     |
+| Clip Width             | 0.591 in     |
+| Clip Height            | 0.236 in     |
+| Clip Inner Dimension   | 0.079 in     |
 
 ####**Distribution Board**
 ![Imgur](http://i.imgur.com/8923k6n.png)    
