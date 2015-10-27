@@ -20,9 +20,10 @@ Jarod Feller completed the power block prototyping. All components used were the
 ####**Ultiboard Layout**
 ![Imgur](http://i.imgur.com/sa0jzH2.png)   
 ####**Measured Outputs**
-
-####**Dimensions**  
-
+| Voltage Input | Current Input Limit | Desired Output Voltage | Measured Output |
+|:-------------:|:-------------------:|------------------------|-----------------|
+| 5 V           | 100 mA              | 5 V                    | 4.988 V         |
+| 5 V           | 100 mA              | 3.3 V                  | 3.3118 V        |   
 ####**Prototyping Pictures** 
 
 ##**Battery**
