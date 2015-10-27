@@ -16,9 +16,10 @@ Jarod Feller completed the power block prototyping. All components used were the
 | RightAngle 2 pin headers                | 5        |   
 
 ####**Schematic**
-![Imgur](http://i.imgur.com/GvB9fiz.png)   
+![Imgur](http://i.imgur.com/GvB9fiz.png)  
+DistributionBoardv1.3 includes vertical headers. DistributionBoardv1.3 includes a ground plane and allows smaller dimensions for the board.   
 ####**Ultiboard Layout**
-![Imgur](http://i.imgur.com/sa0jzH2.png)   
+![Imgur](http://i.imgur.com/xfjoZH1.png)
 ####**Measured Outputs**
 | Voltage Input | Current Input Limit | Desired Output Voltage | Measured Output |
 |:-------------:|:-------------------:|------------------------|-----------------|
@@ -27,6 +28,9 @@ Jarod Feller completed the power block prototyping. All components used were the
 ####**Prototyping Pictures** 
 
 ##**Battery**
+The required current output for the device is 342mA.  Testing the battery with a 550mA current
+output 1.6 times the required amount.  2.565 Watt output split among quarter watt resistors as 
+shown below in the Battery Testing Schematic.   
 ####**Required Components**
 |                   Item                  | Quantity |
 |:---------------------------------------:|:--------:|
@@ -36,7 +40,9 @@ Jarod Feller completed the power block prototyping. All components used were the
 ####**Schematic**
 ![Imgur](http://i.imgur.com/kH3glXS.png)   
 ####**Measured Outputs**
-
+![Imgur](http://i.imgur.com/ycVUF6r.png)   
+PowerBank output stops at one hour and thirty minutes.  Full charge of the Powerbank necessary 
+for another test.  Device is not at full capacity for data shown.   
 ####**Prototyping Pictures**  
 
 ##**Charger**
@@ -50,7 +56,6 @@ Jarod Feller completed the power block prototyping. All components used were the
 
 ####**Schematic**
 ![Imgur](http://i.imgur.com/VmaKoet.png)   
-####**Measured Outputs**
 
 ####**Prototyping Picture**
 
