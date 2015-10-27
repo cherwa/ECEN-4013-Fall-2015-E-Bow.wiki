@@ -24,3 +24,5 @@ The LCD screen fits neatly into this 3-D printed case, which contains holes that
 This is the initial cutout for the bow's wooden frame.   
 ![Imgur](http://i.imgur.com/wIBc5il.png)   
 This is the final cutout of the bow's wooden frame. Tape measurer for scale. 
+![Bow3](http://i.imgur.com/YRnFkZx.jpg)   
+This is the sanded and stained wooden bow a few months after being made. Quarter for scale.   
