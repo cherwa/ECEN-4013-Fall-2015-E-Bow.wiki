@@ -1,7 +1,8 @@
 ## **Audio Prototyping**
 
 ###**Block Diagram**
-####**Hardware Inputs**
+![Imgur](http://i.imgur.com/e3fBmnt.png)   
+
 ####**Software Functions**
 | Function Name | Description of Expected Outputs to Function | Input Parameters | Return Values                 |
 |:-------------:|:-------------------------------------------:|------------------|-------------------------------|
@@ -13,6 +14,8 @@
 | c             | Cool down mode                              | User char = c    | Play cool.wav                 |
 | d             | Damage mode                                 | User char = d    | Play damage.wav               |
 ####**Prototype Schematic**
-####**Prototype Software Flowchart**
+![Imgur](http://i.imgur.com/6DhMnXG.png)
+####**Prototype Software Flowchart**   
+![Imgur](http://i.imgur.com/1J6zm49.png)   
 ####**Prototyping Pictures**
 ####**Prototype Testing Outputs**
