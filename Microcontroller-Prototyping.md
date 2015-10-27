@@ -24,3 +24,13 @@
 | Input Name | Description of Signal | Expected Range |
 |:--------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|----------------|
 | uint8_t drawStrength | A local variable set by the measureDrawStrength() method (an input to the block). It is an integer representation of the user’s draw strength when the bow is fired. This is sent to the sendIR method. | 0-4 |  
+
+####**Testing the Inputs**
+|                             User Input                             |                                                                                                     Expected Output                                                                                                    |
+|:------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| 1. Power on the microcontroller                                    | 1. Green LED is on (mana is full)                                                                                                                                                                                      |
+| 2. Press the button once (bow knocking and firing)                 | 1. Red LED stays on for 1 second (indicates sendIR received a value for drawStrength)    2. Green LED blinks 3 times with a 3 second gap between blinks (mana is replenishing)    3. Green LED stays on (mana is full) |
+| 3. Repeatedly press button (new press each time red LED turns off) | 1. Yellow LED turns on (cool down mode is starting)    2.Green LED blinks 3 times with a 3 second gap between blinks (mana is replenishing)    3. Yellow LED turns off (cool down mode is complete)                    |
+####**Test Point Descriptions**
+
+####**Debug Locations**
