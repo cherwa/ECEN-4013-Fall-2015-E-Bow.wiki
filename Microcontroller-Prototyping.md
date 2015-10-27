@@ -55,3 +55,11 @@
 ![Imgur](http://i.imgur.com/WT0O4i3.png)   
 ![Imgur](http://i.imgur.com/ZdhyEMt.png)   
 ![Imgur](http://i.imgur.com/hQvUuUi.png)   
+
+####**Prototype Pictures**
+![Imgur](http://i.imgur.com/sBakUQV.png?1)   
+Initial Startup, the green LED is on constantly because mana is full.   
+![uC3](http://i.imgur.com/hRJN4oV.jpg?1)   
+The button was pressed, so the red LED lights up to indicate arrow being knocked and fired. Green LED stays on during this and turns off once the arrow is fired (red LED off) because mana is no longer full.   
+![uC1](http://i.imgur.com/CRR5ZYkh.jpg)   
+Once the arrow has been fired a certain amount of times, mana will reach zero, and the main program will enter cool down mode, which is shown above with the yellow LED being lit.   
