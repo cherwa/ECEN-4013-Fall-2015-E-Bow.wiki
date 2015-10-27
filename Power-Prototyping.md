@@ -63,8 +63,8 @@ All power packaging parts are 3-D printed.
 ![Imgur](http://i.imgur.com/sa0jzH2.png)   
 This handle will go on the wooden frame of the bow to house the battery. The user's hand will slide into the gap and hold on to the bow.   
 #####Dimensions
-|      Function Name     | Description  |
-|:----------------------:|:------------:|
+|       Dimension       |     Value     |
+|:---------------------:|:-------------:|
 | Width                  | 1.1 in       |
 | Length                 | 3.617 in     |
 | Height                 | 5.876 in     |
@@ -78,8 +78,8 @@ This handle will go on the wooden frame of the bow to house the battery. The use
 ![Imgur](http://i.imgur.com/hpNK9Ze.png)     
 This is the CAD drawing of the mounting cap, meant to go over the battery with a hole for the USB connector.   
 #####Dimensions
-|      Function Name      | Description  |
-|:-----------------------:|:------------:|
+|       Dimension       |     Value     |
+|:---------------------:|:-------------:|
 | Inner Cylinder Diameter | 0.9375 in    |
 | Outer Cylinder Diameter | 1.1 in       |
 | Clip Cylinder Diameter  | 0.079 in     |
@@ -92,6 +92,8 @@ This is a bottom-view of the distribution board packaging.
 ![Imgur](http://i.imgur.com/XwBRCt2.png)   
 This is a top-view of the distribution board packaging.   
 #####Dimensions
+|       Dimension       |     Value     |
+|:---------------------:|:-------------:|
 | Total Length          | 1.47 in       |
 | Total Width           | 1.48 in       |
 | Total Height          | 0.543 in      |
