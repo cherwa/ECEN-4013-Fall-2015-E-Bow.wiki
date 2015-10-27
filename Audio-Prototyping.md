@@ -18,5 +18,7 @@
 ####**Prototype Software Flowchart**   
 ![Imgur](http://i.imgur.com/1J6zm49.png)   
 ####**Prototyping Pictures**
+![AudioPrototype](http://i.imgur.com/U2oFkgDh.jpg)
+Shown is the SD card breakout board from adafruit hooked up to a speaker (not the intended speaker selected in the research phase). The different speaker is because the team did not want the selected speaker to be blown during the prototype demonstration for the SD card reader.
 ####**Prototype Testing Outputs**
 The program was tested using UART to communicate with the microcontroller in order to control what sound is played.
