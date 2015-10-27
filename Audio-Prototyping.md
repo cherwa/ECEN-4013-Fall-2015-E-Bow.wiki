@@ -19,3 +19,4 @@
 ![Imgur](http://i.imgur.com/1J6zm49.png)   
 ####**Prototyping Pictures**
 ####**Prototype Testing Outputs**
+The program was tested using UART to communicate with the microcontroller in order to control what sound is played.
