@@ -4,7 +4,7 @@
 
 ##**Main Loop**
 ####**Block Diagram**
-
+![Imgur](http://i.imgur.com/nPwvBmg.png)   
 ####**Software Functions**
 |     Function Name    |                                                                                                                                                                                                       Description                                                                                                                                                                                                       | Input Parameters | Return Value |
 |:--------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|------------------|--------------|
@@ -46,3 +46,12 @@
 | void sendIR(uint8_t strength) | Turns off red LED to indicate an arrow was fired, decreases mana by 3 or sets it to 0 based on its value, and turns off green LED to indicate mana is no longer full | Red LED off |
 | ISR(TIMER0_OVF_vect) | Flashes green LED when mana is increased (every 3 seconds). If mana is full, it turns on the green LED (mana == MAX_MANA). | Green LED flash: mana increase Green LED on: mana full |
 | void coolDownMode() | When coolDownMode is entered, turns on yellow LED. When coolDownMode is complete, turns off yellow LED. | Yellow LED on: cool down mode entered Yellow LED off: cool down mode complete |
+
+####**Prototype Software Flowcharts**
+#####Test Points are Labeled:
+![Imgur](http://i.imgur.com/k6DskcR.png)   
+![Imgur](http://i.imgur.com/rdRy2NW.png)   
+![Imgur](http://i.imgur.com/64CrKZb.png)   
+![Imgur](http://i.imgur.com/WT0O4i3.png)   
+![Imgur](http://i.imgur.com/ZdhyEMt.png)   
+![Imgur](http://i.imgur.com/hQvUuUi.png)   
