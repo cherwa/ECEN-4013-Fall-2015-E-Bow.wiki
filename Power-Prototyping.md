@@ -25,7 +25,6 @@ DistributionBoardv1.3 includes vertical headers. DistributionBoardv1.3 includes 
 |:-------------:|:-------------------:|------------------------|-----------------|
 | 5 V           | 100 mA              | 5 V                    | 4.988 V         |
 | 5 V           | 100 mA              | 3.3 V                  | 3.3118 V        |   
-####**Prototyping Pictures** 
 
 ##**Battery**
 The required current output for the device is 342mA.  Testing the battery with a 550mA current
@@ -44,7 +43,8 @@ shown below in the Battery Testing Schematic.
 PowerBank output stops at one hour and thirty minutes.  Full charge of the Powerbank necessary 
 for another test.  Device is not at full capacity for data shown.   
 ####**Prototyping Pictures**  
-
+![BatteryPrototype](http://i.imgur.com/4l1wBvX.jpg)
+Shown is the battery being tested to see total mAh available using the estimated current draw of the bow.   
 ##**Charger**
 ####**Required Components**
 |                             Item                             | Quantity |
@@ -58,7 +58,8 @@ for another test.  Device is not at full capacity for data shown.
 ![Imgur](http://i.imgur.com/VmaKoet.png)   
 
 ####**Prototyping Picture**
-
+![Charger](http://i.imgur.com/KYQYTFM.jpg)   
+Pictured is the charger for the battery.   
 ##**Power Packaging**
 All power packaging parts are 3-D printed.   
 ####**3-D Printing Material**
@@ -68,6 +69,8 @@ All power packaging parts are 3-D printed.
 ####**Handle**
 ![Imgur](http://i.imgur.com/sa0jzH2.png)   
 This handle will go on the wooden frame of the bow to house the battery. The user's hand will slide into the gap and hold on to the bow.   
+![HandlePrinted](http://i.imgur.com/aih2gOX.jpg)   
+This is the finished 3-D printed handle for the battery casing.
 #####Dimensions
 |       Dimension       |     Value     |
 |:---------------------:|:-------------:|
@@ -83,6 +86,8 @@ This handle will go on the wooden frame of the bow to house the battery. The use
 ####**Mounting Cap**
 ![Imgur](http://i.imgur.com/hpNK9Ze.png)     
 This is the CAD drawing of the mounting cap, meant to go over the battery with a hole for the USB connector.   
+![MountingCapPrinted](http://i.imgur.com/sxeHDEy.jpg)
+This is the finished 3-D printed mounting cap.  
 #####Dimensions
 |       Dimension       |     Value     |
 |:---------------------:|:-------------:|
@@ -97,6 +102,8 @@ This is the CAD drawing of the mounting cap, meant to go over the battery with a
 This is a bottom-view of the distribution board packaging.
 ![Imgur](http://i.imgur.com/XwBRCt2.png)   
 This is a top-view of the distribution board packaging.   
+![DistributionBoardPrinted](http://i.imgur.com/YszkdUU.jpg)
+This is the finished 3-D printed distribution board packaging.
 #####Dimensions
 |       Dimension       |     Value     |
 |:---------------------:|:-------------:|
