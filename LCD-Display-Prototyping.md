@@ -8,6 +8,12 @@
 |:----------:|:---------------------------:|----------------|
 | SPI Data   | 6-wire serial communication | 0 – 3.3V       |
 | Vin        | 3.3V supply                 | 3.3V           |   
+
+####**Hardware Outputs**
+| Output Name | Description of Signal | Expected Range |
+|:-----------:|:---------------------:|----------------|
+| Display     | SPI to LCD display    | 0 – 3.3V       |   
+
 ####**Software Functions**
 |   Function Name   |               Description               | Input Parameters | Return Value  |
 |:-----------------:|:---------------------------------------:|------------------|---------------|
