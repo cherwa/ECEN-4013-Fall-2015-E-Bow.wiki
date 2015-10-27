@@ -16,9 +16,9 @@ Jarod Feller completed the power block prototyping. All components used were the
 | RightAngle 2 pin headers                | 5        |   
 
 ####**Schematic**
-
+![Imgur](http://i.imgur.com/GvB9fiz.png)   
 ####**Ultiboard Layout**
-
+![Imgur](http://i.imgur.com/sa0jzH2.png)   
 ####**Measured Outputs**
 
 ####**Dimensions**  
@@ -33,7 +33,7 @@ Jarod Feller completed the power block prototyping. All components used were the
 | 6’ Micro USB extension cable            | 1        |
 | 100ohm (1/4) Watt Resistor              | 11       |   
 ####**Schematic**
-
+![Imgur](http://i.imgur.com/kH3glXS.png)   
 ####**Measured Outputs**
 
 ####**Prototyping Pictures**  
@@ -48,7 +48,7 @@ Jarod Feller completed the power block prototyping. All components used were the
 | Various Length Wires                                         | 1        |   
 
 ####**Schematic**
-
+![Imgur](http://i.imgur.com/VmaKoet.png)   
 ####**Measured Outputs**
 
 ####**Prototyping Picture**
@@ -57,7 +57,14 @@ Jarod Feller completed the power block prototyping. All components used were the
 ####**3-D Printing Material**
 
 ####**Handle**
-
+![Imgur](http://i.imgur.com/sa0jzH2.png)   
+This handle will go on the wooden frame of the bow to house the battery. The user's hand will slide into the gap and hold on to the bow.   
 ####**Mounting Cap**
+![Imgur](http://i.imgur.com/hpNK9Ze.png)     
+This is the CAD drawing of the mounting cap, meant to go over the battery with a hole for the USB connector.   
 
 ####**Distribution Board**
+![Imgur](http://i.imgur.com/8923k6n.png)    
+This is a bottom-view of the distribution board packaging.
+![Imgur](http://i.imgur.com/XwBRCt2.png)   
+This is a top-view of the distribution board packaging.   
