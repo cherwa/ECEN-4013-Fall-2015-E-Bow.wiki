@@ -92,7 +92,6 @@ This is a bottom-view of the distribution board packaging.
 ![Imgur](http://i.imgur.com/XwBRCt2.png)   
 This is a top-view of the distribution board packaging.   
 #####Dimensions
-|:---------------------:|:-------------:|
 | Total Length          | 1.47 in       |
 | Total Width           | 1.48 in       |
 | Total Height          | 0.543 in      |
