@@ -7,7 +7,7 @@
 ####**Software Functions**
 ####**Prototype Schematic**
 ####**Prototype Software Flowchart**
-![Imgur](http://i.imgur.com/sZMeg5F.png)   
+![Imgur](http://i.imgur.com/Dvxj4W8.png)
 ####**Prototyping Pictures**
 ####**Prototype Testing Outputs**
 ![Imgur](http://i.imgur.com/ooRXal2.png)   
