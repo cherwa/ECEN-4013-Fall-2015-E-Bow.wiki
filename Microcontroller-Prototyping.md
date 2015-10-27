@@ -39,3 +39,10 @@
 | Yellow LED | Indicates cool down mode method has been called | On, Off |
 | Button | Used to indicate user is knocking bow | N/a |
 ####**Debug Locations**
+| Debug Location | Description of Signal and Debug Statement Method | Expected Outputs |
+|:-----------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|
+| BOOL bowKnocked() | Dummy method that checks to see if button has been pressed by user. Turns on red LED if button is pressed, returns TRUE. Otherwise, returns FALSE. | TRUE or FALSE Red LED on |
+| uint8_t measureDrawStrength() | Delays program for 1 second to simulate user drawing back and firing bow, then returns arbitrary value for the draw strength | 5 (uint8_t) |
+| void sendIR(uint8_t strength) | Turns off red LED to indicate an arrow was fired, decreases mana by 3 or sets it to 0 based on its value, and turns off green LED to indicate mana is no longer full | Red LED off |
+| ISR(TIMER0_OVF_vect) | Flashes green LED when mana is increased (every 3 seconds). If mana is full, it turns on the green LED (mana == MAX_MANA). | Green LED flash: mana increase Green LED on: mana full |
+| void coolDownMode() | When coolDownMode is entered, turns on yellow LED. When coolDownMode is complete, turns off yellow LED. | Yellow LED on: cool down mode entered Yellow LED off: cool down mode complete |
