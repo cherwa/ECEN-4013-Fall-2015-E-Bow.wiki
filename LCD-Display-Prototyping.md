@@ -4,7 +4,19 @@
 ![Imgur](http://i.imgur.com/sZMeg5F.png)   
 
 ####**Hardware Inputs**
+| Input Name |    Description of Signal    | Expected Range |
+|:----------:|:---------------------------:|----------------|
+| SPI Data   | 6-wire serial communication | 0 – 3.3V       |
+| Vin        | 3.3V supply                 | 3.3V           |   
 ####**Software Functions**
+|   Function Name   |               Description               | Input Parameters | Return Value  |
+|:-----------------:|:---------------------------------------:|------------------|---------------|
+| playDead()        | Screen for displaying health = 0(death) | Global variables | void          |
+| damadgeRecieved() | Read Health and display it              | Global variables | void          |
+| replinnishMana()  | Add to more mana and display it         | Global variables | void          |
+| bowFired()        | Decrement mana and power and display    | Global variables | void          |
+| bowDrawn()        | Display power variations                | Global variables | void          |
+| initSetup()       | Basic setup of display on startup       | Global variables | Unsigned long |
 ####**Prototype Schematic**
 ####**Prototype Software Flowchart**
 ![Imgur](http://i.imgur.com/Dvxj4W8.png)
