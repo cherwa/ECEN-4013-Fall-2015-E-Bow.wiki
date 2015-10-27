@@ -27,7 +27,7 @@
 ####**Prototype Software Flowchart**
 ![Imgur](http://i.imgur.com/Dvxj4W8.png)
 ####**Prototyping Pictures**
-![LCDPrototype](http://i.imgur.com/eDUR9bVh.jpg)   
+![LCDPrototype](http://i.imgur.com/eDUR9bV.jpg?1)    
 Shown is the LCD display with the option to decrease health via button press in order to demonstrate drawing and redrawing characters.   
 ####**Prototype Testing Outputs**
 ![Imgur](http://i.imgur.com/ooRXal2.png)   
