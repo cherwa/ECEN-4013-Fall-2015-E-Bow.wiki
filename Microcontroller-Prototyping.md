@@ -19,3 +19,8 @@
 |:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------:|----------------|
 | BOOL bowKnocked() | Boolean signal from bowKnocked() method polled in the main loop. This indicates whether or not the user has indicated the bow | TRUE or FALSE |
 | uint8_t drawStrength | An integer value that represents the strength of the user’s draw back when the arrow is fired. This is sent from the measureDrawStrength() method. | 0-4 |   
+
+####**Software Outputs**
+| Input Name | Description of Signal | Expected Range |
+|:--------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|----------------|
+| uint8_t drawStrength | A local variable set by the measureDrawStrength() method (an input to the block). It is an integer representation of the user’s draw strength when the bow is fired. This is sent to the sendIR method. | 0-4 |  
