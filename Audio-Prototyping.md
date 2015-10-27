@@ -1,1 +1,18 @@
 ## **Audio Prototyping**
+
+###**Block Diagram**
+####**Hardware Inputs**
+####**Software Functions**
+| Function Name | Description of Expected Outputs to Function | Input Parameters | Return Values                 |
+|:-------------:|:-------------------------------------------:|------------------|-------------------------------|
+| 0             | Input 0 draw strength (knock)               | User char = 0    | Play knock.wav                |
+| 1             | 1st draw strength range draw/release        | User char = 1    | Play dlow.wav Play rlow.eav   |
+| 2             | 2nd draw strength range draw/release        | User char = 2    | Play dmed.wav Play rmed.wav   |
+| 3             | 3rd draw strength range draw/release        | User char = 3    | Play dhigh.wav Play rhigh.wav |
+| 4             | 4th draw strength range draw/release        | User char = 4    | Play dext.wav Play rext.wav   |
+| c             | Cool down mode                              | User char = c    | Play cool.wav                 |
+| d             | Damage mode                                 | User char = d    | Play damage.wav               |
+####**Prototype Schematic**
+####**Prototype Software Flowchart**
+####**Prototyping Pictures**
+####**Prototype Testing Outputs**
