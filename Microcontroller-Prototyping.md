@@ -32,5 +32,10 @@
 | 2. Press the button once (bow knocking and firing)                 | 1. Red LED stays on for 1 second (indicates sendIR received a value for drawStrength)    2. Green LED blinks 3 times with a 3 second gap between blinks (mana is replenishing)    3. Green LED stays on (mana is full) |
 | 3. Repeatedly press button (new press each time red LED turns off) | 1. Yellow LED turns on (cool down mode is starting)    2.Green LED blinks 3 times with a 3 second gap between blinks (mana is replenishing)    3. Yellow LED turns off (cool down mode is complete)                    |
 ####**Test Point Descriptions**
-
+| T.P. Name | Description of Signal and Measurement Descriptions | Range of Values |
+|:----------:|:--------------------------------------------------------------------------------:|:-----------------:|
+| Green LED | Flashes when mana is increases. Stays on when mana is full. | On, Flashing, Off |
+| Red LED | Indicates bow knock, measure draw strength, and send IR methods are being called | On, Off |
+| Yellow LED | Indicates cool down mode method has been called | On, Off |
+| Button | Used to indicate user is knocking bow | N/a |
 ####**Debug Locations**
