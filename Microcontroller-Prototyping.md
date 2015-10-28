@@ -1,8 +1,11 @@
 ## **Microcontroller Prototyping**
 
 ##**Microcontroller Hardware**
+Nick Ritchie created a microcontroller with a 16 MHz external oscillator. He added sockets to the digital and ADC pins for other team members to test their code. He also added pins connected to the programming pins in order to load the chip, and he added a button connected to the reset pin in order to easily reset the chip when needed.   
+
 
 ##**Main Loop**
+Katie Hobble created the prototype main loop and main program using C in Atmel Studio 6.2. The code was loaded using a USB tiny to the microcontroller board created above.
 ####**Block Diagram**
 ![Imgur](http://i.imgur.com/nPwvBmg.png)   
 ####**Software Functions**
