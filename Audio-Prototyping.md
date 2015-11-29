@@ -18,9 +18,10 @@
 None of the components used were selected in research. After attempting to prototype with all of the first options from research, Micheal found that the speaker was not loud enough, the amplifier created static and distorted noise, and the SD Card Reader was not functioning properly with the microcontroller.    
    
 ####Prototype Audio Decoder
-![Imgur](http://i.imgur.com/zL1qgaV.png "Amplifier")   
-Picture: http://s3.amazonaws.com/emimg/Products/NN-192/1S.JPG   
-Datasheet: [LM358N](http://www.ti.com/product/LM358-N/datasheet)
+![Board](http://www.adafruit.com/images/970x728/2342-00.jpg "Audio Decoder")   
+Picture: http://www.adafruit.com/images/970x728/2342-00.jpg  
+Datasheet: [Audio FX Sound Board (See Description)](http://www.adafruit.com/products/2342?gclid=Cj0KEQiA4eqyBRDUh7Omv9vCtsoBEiQAspfs8gv40PxmeXxm-5M3e5hvL5f8_iHMpnfnyaX7FPVPPmwaAjs-8P8HAQ)
+#####Summary
 |    Brand   |             Model            |    Size (in)   | Memory |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
 | Adafruit   | Audio FX Sound Board |         1.9x0.85| 2 MB Flash      | $19.95 |
@@ -35,7 +36,12 @@ short so the implication of using an audio FX board from Adafruit limits the com
 to the advantage of integrating code to match the final layout of the main loop of the E-Bow. 
 Prototyping with the new audio board was 100% successful upon testing for prototyping and cleans up 
 the amount of code that must be used for integration.
+
 ####Prototype Amplifier
+![Board](http://sigma.octopart.com/9964374/image/National-Semiconductor-LM386N-1/NOPB.jpg "Amplifier")      
+Picture: http://sigma.octopart.com/9964374/image/National-Semiconductor-LM386N-1/NOPB.jpg 
+Datasheet: [LM386N]http://www.mouser.com/ds/2/405/lm386-453073.pdf)   
+#####Summary
 |       Brand       |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
 |:-----------------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
 | Texas Instruments | LM386N   |   0.3x0.4 | 4                      | No             | $1.99 | 
@@ -46,10 +52,13 @@ prototyping phase. Through testing, an LM386 low voltage audio amplifier chip wa
 the audio was much cleaner and provided a better sound quality than that of the LM358. The team 
 elected not to use a pre-built amplification chip in order to limit space and use more team creativity to 
 get the desired set gain for the E-Bow audio amplification.
+
 ####Prototype Speaker
 ![Imgur](http://media.digikey.com/photos/CUI%20Photos/GF0501,GF0571,GF0573,GF0661,GF0701,GF0771,GF0922_sml.jpg "Speaker")   
 Picture: http://media.digikey.com/photos/CUI%20Photos/GF0501,GF0571,GF0573,GF0661,GF0701,GF0771,GF0922_sml.jpg    
 Datasheet: [GF0501-ND](http://www.cui.com/product/resource/gf0501.pdf)   
+
+#####Summary
 | Brand | Model | Diameter (in) | Impedance (Ω) | Power Rating (W) | Freq. Range (Hz) | Price | Casing |
 |:--------:|:---------:|:-------------:|:-------------:|:----------------:|:----------------:|:-----:|:------:|
 | CUI Inc. | GF0501-ND | 2 | 8 | 0.5 | 450-5900 | $4.47 | None |   
@@ -66,13 +75,13 @@ bottom of the speaker also makes it easier for mounting for final integration of
 ####**Prototype Schematic**
 ![Imgur](http://i.imgur.com/f5CTgNh.jpg)
 ####**Prototype Ultiboard**
-![Imgur](http://i.imgur.com/f5CTgNh.jpg)
+![Imgur](http://i.imgur.com/fdKkakS.jpg)   
 ####**Prototype Software Flowchart**   
 ![Imgur](http://i.imgur.com/1J6zm49.png)     
 ####**Prototyping Pictures**
 ![Imgur](http://i.imgur.com/fu7mk6L.jpg)   
 The breadboarded audio system.    
-![Imgur](http://i.imgur.com/fu7mk6L.jpg)   
+![Imgur](http://i.imgur.com/aA0AuVs.jpg)   
 The audio system soldered to a milled board   
 
 ####**Prototype Testing Outputs**
