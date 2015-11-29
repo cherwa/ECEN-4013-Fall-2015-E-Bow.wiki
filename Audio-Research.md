@@ -8,13 +8,13 @@
 >  - It must also indicate when it is in cool down   
 
 ##**SD Card Reader**
-![SD](http://i.imgur.com/gS4MMu0.png "SD Card Reader")   
-Picture: http://www.adafruit.com/images/970x728/254-05.jpg   
-Datasheet: [microSD Card Breakout Board+ (See Description)](https://www.adafruit.com/products/254)  
+![SD](http://i.imgur.com/ejDnyNj.jpg) 
+Picture: http://www.adafruit.com/images/970x728/2133-00.jpg  
+Datasheet: [Audio FX Sound Board (See Description)](http://www.adafruit.com/products/2133)
 ####**SD Card Reader Summary**
 |    Brand   |             Model            |    Size (in)   | Memory (GB) |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
-|
+| Adafruit   | Audio FX Sound Board         |       1.9x0.85 | 2 MB Flash  | $19.95 |
 | Adafruit   | microSD Card Breakout Board+ |         1x1.25 | 4           | $14.95 |
 | 4D Systems | SOMO-II Audio Sound Module   |        0.8x0.8 | 32          | $25.00 | 
 | TFT LCD    | ILI9340                      | 2.2 (diagonal) | 4           | $24.95 | 
@@ -54,19 +54,24 @@ Datasheet: [LM358N](http://www.ti.com/product/LM358-N/datasheet)
 | Adafruit   | PAM8302A |   0.6x0.9 | 3                      | Yes            | $3.95 | 
 | Burr-Brown | OPA134   | 1.6x2.6   | 5                      | No             | $2.94 | 
 
-######Option 1 - LM358N
-The first choice selected is the LM358N Op-amp. This choice was selected as the team   
-has experience using this chip in Experimental Methods. It also has a minimum voltage    
-supply of 3V which is in the range as the team is anticipating using a voltage supply   
-of 5V.      
+######Option 1 - LM386N Low Voltage Audio Amplifier
+A different amplifier chip was also selected during the prototyping phase. The   
+original selection was the LM358N Op-Amp, but it produced a lot of static feedback   
+during testing. The LM386 chip provided much cleaner audio and still allowed Michael   
+to be creative when creating his own amplifier board.   
 
-######Option 2 - PAM8302A
+######Option 2 - LM358N
+The second choice is the LM358N Op-amp. The team has experience using this chip    
+in Experimental Methods. It also has a minimum voltage supply of 3V which is in     
+the range as the team is anticipating using a voltage supply of 5V.     
+
+######Option 3 - PAM8302A
 Option 2 is an amplifier board that holds a PAM8302A chip that is already pre-built and   
 would not show engineering improvement and modification. This board also takes up a    
 lot of space on the outside of the bow with having to make close connections direct to    
 the speaker.    
 
-######Option 3 - OPA134
+######Option 4 - OPA134
 The OPA134 High Performance Op-Amp would be ideal for operation as it would   
 produce clear amplification with minimal distortion. However, the minimum   
 voltage input for this op-amp is 5V which is our maximum ideal voltage.   
