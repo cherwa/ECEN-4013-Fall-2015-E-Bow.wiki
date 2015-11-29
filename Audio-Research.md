@@ -8,9 +8,9 @@
 >  - It must also indicate when it is in cool down   
 
 ##**SD Card Reader**
-![SD](http://i.imgur.com/gS4MMu0.png) 
-Picture: http://www.adafruit.com/images/970x728/254-05.jpg
-Datasheet: [microSD Card Breakout Board+ (See Description)](http://www.adafruit.com/products/254)
+![SD](http://i.imgur.com/gS4MMu0.png)    
+Picture: http://www.adafruit.com/images/970x728/254-05.jpg   
+Datasheet: [microSD Card Breakout Board+ (See Description)](http://www.adafruit.com/products/254)   
 ####**SD Card Reader Summary**
 |    Brand   |             Model            |    Size (in)   | Memory (GB) |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
@@ -36,9 +36,9 @@ this option because it would require 2 people prototyping on the same component
 and might disrupt the display functions that are included in the visual block.   
 
 ##**Amplifier**
-![Imgur](http://i.imgur.com/zL1qgaV.png "Amplifier")
-Picture: 
-Datasheet: [LM386N](http://www.ti.com/lit/ds/symlink/lm386.pdf)  
+![Imgur](http://i.imgur.com/zL1qgaV.png "Amplifier")   
+Picture: http://s3.amazonaws.com/emimg/Products/NN-192/1S.JPG   
+Datasheet: [LM358N](http://www.ti.com/product/LM358-N/datasheet)
 ####**Amplifier Summary**
 |       Brand      |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
 |:----------------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
