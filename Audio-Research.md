@@ -86,34 +86,33 @@ Datasheet: [AS01508MR-R](http://www.mouser.com/ds/2/334/AS01508MR-R-17390.pdf)
 ####**Speaker Summary**
 |    Brand   |    Model    | Diameter (in) | Impedance (Ω) | Power Rating (W) | Freq. Range (Hz) | Price |     Casing    |
 |:----------:|:-----------:|:-------------:|:-------------:|------------------|------------------|:-----:|:-------------:|
+| CUI Inc.   | GF0501-ND   |             2 |             8 |              0.5 |         450-5900 | $4.47 | 
 | PUI Audio  | AS01508MR-R |          0.59 |             8 |              1.2 |        900-12000 | $4.15 | Self-Enclosed |
 | Adafruit   | PAM8302A    |           1.1 |             8 |              0.2 |         F0-11000 | $1.85 | Hard Plastic  |
 | Cover Industrial | Dynamic Speaker      |           1.5 |             8 |             0.25 |        440-20000 | $1.75 | None          |
 
-######Option 1 - AS01508MR-R
-The first choice speaker selection is the semi-enclosed  0.59" speaker from mouser.com.    
-This speaker is the highest cost for the 3 options considered but has the smallest space    
-and optimal range of frequency. This speaker has a frequency of 900Hz to 12kHz.    
-For the speaker selection, the team wants to have a speaker that can have optimal   
-output when adding in the amplifier component. When the bow is drawn and released at   
-different strengths the audio must be varied so in order to select the best speaker the    
-team would like a small speaker with the ability to not diffuse with the amplification.    
+######Option 1 - 
+
+######Option 2 - AS01508MR-R
+This speaker selection is the semi-enclosed  0.59" speaker from mouser.com.    
+This speaker is the highest cost for the 4 options considered but has the smallest space    
+and a good range of frequency. This speaker has a frequency of 900Hz to 12kHz.    
 Another component of this selection is choosing a speaker that is already in some form    
 of case. This speaker has a flush case that can be mounted to the bow. If the speaker   
 option for the non-enclosed 1.5" from Adafruit is used then a 3D printed case would have    
 to be made so that it could be mounted to the bow. This option also has the highest    
 power rating so in the event of a power surge or malfunction this should prevent    
-the speaker from frying.    
+the speaker from frying. However, during testing, the team decided this speaker did not   
+have a loud enough volume range, so option 1 was selected.   
 
-######Option 2 - PAM8302A
+######Option 3 - PAM8302A
 The 1.1" fully enclosed speaker is a larger size speaker with optimal frequency output    
 ranges. It also provides a shell that would eliminate having to make a case housing for    
 the speaker. However, this speaker has 2 long stem prongs on the bottom that are   
 geared towards breadboard placement which makes it difficult to mount.  
 
-######Option 3 - Dynamic Speaker
-This is the largest speaker selection. By using a larger speaker it    
+######Option 4 - Dynamic Speaker
+This is the second largest speaker selection. By using a larger speaker it    
 could make it more predominant on the bow and was intended to give more output.    
 However, it has the same power rating as option 2 and a smaller frequency    
-range. The casing for this size would also make it difficult to find placement   
-on the face of the bow.   
+range.   
