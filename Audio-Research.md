@@ -86,7 +86,7 @@ Datasheet: [AS01508MR-R](http://www.mouser.com/ds/2/334/AS01508MR-R-17390.pdf)
 ####**Speaker Summary**
 |    Brand   |    Model    | Diameter (in) | Impedance (Ω) | Power Rating (W) | Freq. Range (Hz) | Price |     Casing    |
 |:----------:|:-----------:|:-------------:|:-------------:|------------------|------------------|:-----:|:-------------:|
-| CUI Inc.   | GF0501-ND   |             2 |             8 |              0.5 |         450-5900 | $4.47 | 
+| CUI Inc.   | GF0501-ND   |             2 |             8 |              0.5 |         450-5900 | $4.47 | None |
 | PUI Audio  | AS01508MR-R |          0.59 |             8 |              1.2 |        900-12000 | $4.15 | Self-Enclosed |
 | Adafruit   | PAM8302A    |           1.1 |             8 |              0.2 |         F0-11000 | $1.85 | Hard Plastic  |
 | Cover Industrial | Dynamic Speaker      |           1.5 |             8 |             0.25 |        440-20000 | $1.75 | None          |
@@ -95,8 +95,8 @@ Datasheet: [AS01508MR-R](http://www.mouser.com/ds/2/334/AS01508MR-R-17390.pdf)
 
 ######Option 2 - AS01508MR-R
 This speaker selection is the semi-enclosed  0.59" speaker from mouser.com.    
-This speaker is the highest cost for the 4 options considered but has the smallest space    
-and a good range of frequency. This speaker has a frequency of 900Hz to 12kHz.    
+This speaker was the highest cost for the initial 3 options considered but    
+has the smallest space and a good range of frequency. This speaker has a frequency of 900Hz to 12kHz.    
 Another component of this selection is choosing a speaker that is already in some form    
 of case. This speaker has a flush case that can be mounted to the bow. If the speaker   
 option for the non-enclosed 1.5" from Adafruit is used then a 3D printed case would have    
