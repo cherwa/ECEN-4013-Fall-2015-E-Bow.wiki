@@ -44,15 +44,16 @@ this option because it would require 2 people prototyping on the same component
 and might disrupt the display functions that are included in the visual block.   
 
 ##**Amplifier**
-![Amp](http://i.imgur.com/zL1qgaV.png "Amplifier")   
-Picture: http://s3.amazonaws.com/emimg/Products/NN-192/1S.JPG   
-Datasheet: [LM358N](http://www.ti.com/product/LM358-N/datasheet)  
+![Amp](http://i.imgur.com/bitR5v9.jpg "Amplifier")
+Picture: https://cdn.shopify.com/s/files/1/0953/5270/products/02761731_00_024b2b0e-5e80-459a-a417-56fd2bc37b2f_grande.jpeg?v=1446834572     
+Datasheet: [LM386N](http://www.ti.com/lit/ds/symlink/lm386.pdf)  
 ####**Amplifier Summary**
-|    Brand   |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
-|:----------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
-| Fairchild  | LM358N   |   0.3x0.4 | 3                      | No             | $0.48 | 
-| Adafruit   | PAM8302A |   0.6x0.9 | 3                      | Yes            | $3.95 | 
-| Burr-Brown | OPA134   | 1.6x2.6   | 5                      | No             | $2.94 | 
+|       Brand      |   Model  | Size (in) | Min Voltage Supply (V) | Preconfigured? | Price |
+|:----------------:|:--------:|:---------:|:----------------------:|----------------|:-----:|
+| Texas Instruments| LM386N   |   0.3x0.4 | 4                      | No             | $1.99 |
+| Fairchild        | LM358N   |   0.3x0.4 | 3                      | No             | $0.48 | 
+| Adafruit         | PAM8302A |   0.6x0.9 | 3                      | Yes            | $3.95 | 
+| Burr-Brown       | OPA134   | 1.6x2.6   | 5                      | No             | $2.94 | 
 
 ######Option 1 - LM386N Low Voltage Audio Amplifier
 A different amplifier chip was also selected during the prototyping phase. The   
