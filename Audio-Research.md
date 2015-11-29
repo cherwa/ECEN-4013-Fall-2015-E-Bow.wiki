@@ -14,22 +14,30 @@ Datasheet: [microSD Card Breakout Board+ (See Description)](https://www.adafruit
 ####**SD Card Reader Summary**
 |    Brand   |             Model            |    Size (in)   | Memory (GB) |  Price |
 |:----------:|:----------------------------:|:--------------:|:-----------:|:------:|
+|
 | Adafruit   | microSD Card Breakout Board+ |         1x1.25 | 4           | $14.95 |
 | 4D Systems | SOMO-II Audio Sound Module   |        0.8x0.8 | 32          | $25.00 | 
 | TFT LCD    | ILI9340                      | 2.2 (diagonal) | 4           | $24.95 | 
 
-######Option 1 -  mircoSD Card Breakout Board+
-The first option selected is the Breakout Board from Adafruit.com. This board can    
+######Option 1 - Audio FX Sound Board
+The Audio FX Sound Board was researched and chosen as the best option during the    
+protoyping phase. The original option chosen was option 2 below, but Michael was   
+never able to get it working properly. The Audio FX Sound Board was being successfully   
+used by other teams already, and its price and shipping time fit into the team's schedule   
+better than any of the other backup options.
+
+######Option 2 -  mircoSD Card Breakout Board+
+The second option selected is the Breakout Board from Adafruit.com. This board can    
 support a 4GB micros which is more than adequate for the file sizes that will be     
 used for the audio. Out of the 3 options considered this is the cheapest selection.
 It is also the medium size considered.    
 
-######Option 2 - SOMO-II Audio Sound Module 
+######Option 3 - SOMO-II Audio Sound Module 
 The SOMO-II Sound module has higher memory capacity and it slightly smaller than this   
 selection, however it does cost considerably more and is only available from Australia    
 so shipping time is a big concern here.    
  
-######Option 3 - ILI9340
+######Option 4 - ILI9340
 Using the SD Card slot on the TFT display board would reduce the surface mounts   
 needed on the bow and less components. However it was decided not to go with   
 this option because it would require 2 people prototyping on the same component   
