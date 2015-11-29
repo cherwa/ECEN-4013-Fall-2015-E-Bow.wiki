@@ -44,7 +44,7 @@ this option because it would require 2 people prototyping on the same component
 and might disrupt the display functions that are included in the visual block.   
 
 ##**Amplifier**
-![Amp](http://i.imgur.com/bitR5v9.jpg "Amplifier")
+![Amp](http://i.imgur.com/bitR5v9.jpg "Amplifier")   
 Picture: https://cdn.shopify.com/s/files/1/0953/5270/products/02761731_00_024b2b0e-5e80-459a-a417-56fd2bc37b2f_grande.jpeg?v=1446834572     
 Datasheet: [LM386N](http://www.ti.com/lit/ds/symlink/lm386.pdf)  
 ####**Amplifier Summary**
