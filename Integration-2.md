@@ -1,5 +1,10 @@
 ## **Ebow Integration 2**
-
+###The Final Boards
+#####Audio Amplifier
+Schematic   
+![Imgur](http://i.imgur.com/FbEr8Bj.png)   
+Ultiboard   
+![Imgur](http://i.imgur.com/RPnao1r.png)
 ###Mounting the Components
 #####Initial components and 3D-Printed mounts attached to bow
 ![Imgur](http://i.imgur.com/PiD154P.jpg)
