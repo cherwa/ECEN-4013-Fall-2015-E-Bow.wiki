@@ -1,6 +1,6 @@
 ## **Ebow Integration 1**
 
-[![Video](http://img.youtube.com/vi/0yNWALn976M/0.jpg)](http://www.youtube.com/watch?v=0yNWALn976M "Video Title")
+[![Video](http://img.youtube.com/vi/0yNWALn976M/0.jpg)](http://www.youtube.com/watch?v=0yNWALn976M "Tim Ebow Integration 1")
 ####**Click To Watch Tim Ebow Integration 1**
 
 ###Integration 1 Setup
