@@ -23,5 +23,5 @@
 ![Imgur](http://i.imgur.com/BpgIyoK.png "Block Diagram V 1.3")   
 
 ##Video
-https://youtu.be/ALE8MYl1yFI
-[![Video](http://img.youtube.com/vi/ALE8MYl1yFI/0.jpg)](http://www.youtube.com/watch?v=ALE8MYl1yFI "Tim Ebow Integration 2")
+[![Video](http://img.youtube.com/vi/ALE8MYl1yFI/0.jpg)](http://www.youtube.com/watch?v=ALE8MYl1yFI "Tim Ebow Integration 2")   
+####Click to Watch Tim Ebow's Video
