@@ -24,4 +24,4 @@
 
 ##Video
 https://youtu.be/ALE8MYl1yFI
-[![Video](http://img.youtube.com/vi/0yNWALn976M/0.jpg)](http://www.youtube.com/watch?v=ALE8MYl1yFI "Tim Ebow Integration 2")
+[![Video](http://img.youtube.com/vi/ALE8MYl1yFI/0.jpg)](http://www.youtube.com/watch?v=ALE8MYl1yFI "Tim Ebow Integration 2")
