@@ -1,10 +1,37 @@
 ## **Ebow Integration 2**
 ###The Final Boards
-#####Audio Amplifier
-Schematic   
+####Audio Amplifier
+**Schematic**   
 ![Imgur](http://i.imgur.com/FbEr8Bj.png)   
-Ultiboard   
-![Imgur](http://i.imgur.com/RPnao1r.png)
+**Ultiboard**   
+![Imgur](http://i.imgur.com/RPnao1r.png)   
+**Pro Board Top and Bottom**   
+![Imgur](http://i.imgur.com/J4UJTZW.jpg)   
+![Imgur](http://i.imgur.com/yPDpnxd.jpg)   
+####IR
+**Schematic**   
+![Imgur](http://i.imgur.com/BKQ8OP0.png)   
+**Ultiboard**   
+![Imgur](http://i.imgur.com/gP701zV.png)   
+**Pro Board Tom and Bottom**   
+![Imgur](http://i.imgur.com/csaqESu.jpg)   
+![Imgur](http://i.imgur.com/bEW48BC.jpg)   
+####Power Distribution Board
+**Schematic**   
+![Imgur](http://i.imgur.com/Q9tGfMN.png)   
+**Ultiboard**   
+![Imgur](http://i.imgur.com/CPeHVYg.png)   
+**Pro Board Top and Bottom**   
+![Imgur](http://i.imgur.com/k3frzOI.jpg)   
+![Imgur](http://i.imgur.com/eByokq2.jpg)   
+####Microcontroller
+**Schematic**   
+![Imgur](http://i.imgur.com/ZYdIjlD.png)   
+**Ultiboard**   
+![Imgur](http://i.imgur.com/ui7mjwe.png)   
+**Pro Board Top and Bottom**   
+![Imgur](http://i.imgur.com/FqYAC8C.jpg)   
+![Imgur](http://i.imgur.com/47xfGaR.jpg)   
 ###Mounting the Components
 #####Initial components and 3D-Printed mounts attached to bow
 ![Imgur](http://i.imgur.com/PiD154P.jpg)
