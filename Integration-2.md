@@ -44,6 +44,11 @@
 #####From top to bottom: Audio speaker, audio amplifier board, audio decoder, microcontroller board    
 ![Imgur](http://i.imgur.com/eyuhbSi.jpg)   
 
+###Final Product
+![Imgur](http://i.imgur.com/7GlKuu9.jpg)   
+![Imgur](http://i.imgur.com/mOsfagh.jpg)   
+![Imgur](http://i.imgur.com/1jaAdU5.jpg)   
+![Imgur](http://i.imgur.com/dOP5BVk.jpg)   
 
 ###Final Source Code
 	/*
